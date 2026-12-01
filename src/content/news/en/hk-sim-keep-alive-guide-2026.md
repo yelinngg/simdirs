@@ -26,11 +26,11 @@ Club Sim's rule is official and simple: buy any pack within 365 days of your las
 
 Three traps worth knowing:
 
-- **New-SIM orders carry a HK$50 minimum charge**: the HK$28 pack requires topping up to HK$50, or take the HK$58 tier directly. First-year cost is higher than the "HK$15 a year" intuition suggests.
+- **Check first-order costs separately**. The product page advertises free SIM delivery on HK$50+ purchases; the FAQ says delivery is free. Neither proves a universal HK$50 minimum charge. Confirm the actual SIM type and checkout total before buying.
 - **Real-name registration is mandatory**: unregistered SIMs get suspended under HK law; visitors can register with a passport in the app.
 - **The 365-day window is hard**: miss it and the number is permanently deactivated. Set a calendar reminder at month 11, not month 12.
 
-For mainland use, Club Sim sells a dedicated [China-Macau roaming zone](/sims/club-sim/): 1GB/HK$38 or 3GB/HK$88 with 90-day validity, and the operator advertises unrestricted social-app access. Note that VoLTE requires a voice pack, and the local voice pack explicitly excludes roaming calls.
+For mainland use, Club Sim sells a dedicated [China-Macau roaming zone](/sims/club-sim/): 1GB/HK$38, 2GB/HK$48, 5GB/HK$98 or 10GB/HK$168 with 90-day validity (live selector checked 1 December 2026), and the operator advertises unrestricted social-app access. Note that VoLTE requires a voice pack, and the local voice pack explicitly excludes roaming calls.
 
 ## 3HK DIY: official carrier identity, but you watch the balance
 
@@ -46,9 +46,9 @@ Two structural limits: plan selection, payment and activation all happen inside 
 
 ## FAQ
 
-**Minimum total cost for verification SMS only?** Club Sim route: ~HK$50 first order (minimum charge) plus HK$15/year renewals — about HK$65 in year one, HK$15/year after. 3HK DIY lives entirely in the app; the community quote is ~HK$200/year.
+**Minimum total cost for verification SMS only?** Existing Club Sim holders can compare HK$15 packs with the 365-day purchase requirement, but a new-SIM order needs its own checkout quote. Receiving SMS alone does not fulfil the pack-purchase renewal rule, and offshore verification-code delivery was not tested. 3HK DIY lives entirely in the app; the community quote is ~HK$200/year.
 
-**Receiving SMS from the mainland?** Both work. On Club Sim, check your voice pack and VoLTE status; on 3HK DIY, enable data roaming and receiving codes is free — but finish in-app real-name registration first.
+**Receiving SMS from the mainland?** Check roaming-SMS availability, incoming-message pricing and registration for the specific plan. A local voice pack or a data-roaming pass does not establish that every verification code will arrive. Club Sim number renewal still requires buying another pack; this review did not test code delivery on either operator.
 
 **What if I miss the window?** Club Sim deactivates permanently and the number may be reassigned — you would need a new SIM and to re-bind every account. That is why this guide keeps pushing calendar reminders.
 
@@ -60,3 +60,6 @@ Two structural limits: plan selection, payment and activation all happen inside 
 - [eSIM exit IP guide](/news/esim-exit-ip-guide-2026/): which country your traffic actually exits from
 - [eSIM verification number guide](/news/esim-verification-number-guide-2026/): can numberless eSIMs receive SMS
 - [How to choose a travel eSIM](/news/how-to-choose-travel-esim-2026/)
+
+
+Review note, 1 December 2026. The Asia pass selector states 365 days, while its linked terms describe 90-day unused entitlement and throttling after 500MB/day to 512kbps. Confirm the purchased SKU expiry; neither period replaces the number-renewal rule. See the [updated Club Sim record](/sims/club-sim/).

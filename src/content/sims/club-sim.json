@@ -4,20 +4,20 @@
     "zh": "Club Sim"
   },
   "tagline": {
-    "en": "CSL's pack-based prepaid: hold a Hong Kong number for HK$15–28 a year",
-    "zh": "CSL 的组合式储值卡，HK$15–28 一年养住香港号码"
+    "en": "Hong Kong number renewal with HK$15 packs, subject to the 365-day purchase rule",
+    "zh": "香港号码按 365 天购包规则续期，组合 HK$15 起"
   },
   "description": {
-    "en": "Club Sim is CSL Mobile's self-service prepaid brand (HKT group, sister of csl/1O1O): buy service packs — local data, voice, Greater-China roaming, Asia-Pacific day passes — in the app or website with no contract and no admin fee. Its keep-alive rule is the standout: buying any pack within 365 days of the last keeps the number alive, with packs starting at HK$15.",
-    "zh": "Club Sim 是 CSL Mobile（香港电讯 HKT 旗下，csl/1O1O 同门）的自助储值品牌：在 App/网站自选服务组合——本地数据、通话、中澳漫游、亚太日票——无合约、无行政费。最大卖点是保号规则：上次购组合后 365 天内再购任意组合即续命，最低组合 HK$15 起。"
+    "en": "Club Sim is CSL Mobile’s Hong Kong prepaid service with physical SIM and eSIM. To retain the number, buy another service pack within 365 days of the last pack purchase. HK$15 Asia passes are listed, but their data expiry and new-SIM checkout costs are separate questions. Real-name registration is required.",
+    "zh": "Club Sim 是 CSL Mobile 的香港储值服务，提供实体 SIM 与 eSIM。保号条件为上次购包后 365 天内再购买服务组合，官网亚洲通行证列 HK$15 起。号码续期与流量包到期分开计算，新卡结账成本另看订单，使用前须完成实名登记。"
   },
   "details": {
-    "en": "Club Sim is not a travel eSIM store — it is a Hong Kong operator's official pack-based prepaid platform, and that is exactly its value. For number parking, the rule is simple and official: purchase any service pack within 365 days of your last purchase and the number stays yours; miss the window and the number is permanently deactivated and may be reassigned. The cheapest keep-alive is the HK$15 Asia 24-hour roaming pass; the cheapest local pack is HK$28 (5GB local data or unlimited local voice, 90 days / 1 month).\n\nMainland China usability (official): a dedicated China-Macau roaming zone sells 1GB/HK$38 and 3GB/HK$88 with 90-day validity, plug-and-play on arrival, with the operator advertising unrestricted social-app access; VoLTE and Wi-Fi Calling are supported (VoLTE requires a voice pack). Note the local voice pack explicitly excludes roaming voice and international calls.\n\nFine print that matters: new-SIM orders carry a minimum charge of HK$50 (buy a $28 pack and you must add items to reach $50, or pick a $58 pack); real-name registration under Hong Kong law is mandatory — unregistered SIMs are suspended — though visitors can register with a passport (this is statutory registration, not 'no-KYC'); eSIM issuance is free by email and physical-to-eSIM conversion is self-service in the app (more than one eSIM swap per year costs HK$40 each); no 5G — the ceiling is 4.5G at 42Mbps; packs are non-refundable. Community 'free-KYC' and MeSIM/Xesim-import claims are not confirmed by any official page and are treated as unverified.\n\nRe-verification (2026-11-12): official pages confirm the Asia 24-hour pass still starts at HK$15, with regional passes at HK$38+ (Europe/Americas) and HK$98+ (Africa/Middle East); local data packs remain 90 days at 4.5G 42Mbps; free SIM delivery on HK$50+ purchases; spending HK$15 in-app earns a Club Stamp redeemable for local/travel data. Per-pack figures (HK$28/38/88/58) carry over from the 2026-09-27 verification - no official changes spotted.",
-    "zh": "Club Sim 不是旅行 eSIM 商店——它是香港运营商的官方组合式储值平台，而这恰恰是它的价值。保号规则官方明确：上次购买服务组合后 365 天内再购任意组合，号码即续命；错过窗口号码被永久停用并可能被分配给他人。最低保号成本是 HK$15 的亚洲 24 小时漫游通行证；最低本地组合 HK$28（5GB 本地数据 90 天，或本地通话短信组合 1 个月）。社区流传的「15 港币一年续期香港号」与官方规则吻合；「HK$6 套餐已取消」属实——$6 现只是通话组合内附送的短信包价值，无独立 $6 套餐。\n\n内地可用性（官方口径）：设「中国内地及澳门漫游数据专区」，1GB/HK$38、3GB/HK$88，90 天有效期，抵埗即用，官方宣称各大社交 App 连接无障碍；支持 VoLTE 与 VoWiFi（Wi-Fi Calling），其中 VoLTE 需购买话音组合。注意本地通话组合明确不支持漫游语音与国际长途。\n\n重要条款：新卡订单最低收费 HK$50（买 $28 组合须加购至 $50，或直接选 $58 组合达标）；实名登记按香港法例强制——未登记储值卡会被停用，访客可凭护照登记（这是法定登记，不是社区说的「免 KYC」）；eSIM 免卡费、付款后 QR 码邮件即达，实体↔eSIM 可 App 内自助互转（一年内换 eSIM 超 1 次每次收 HK$40，eSIM 转回实体须亲身赴门市）；暂不支持 5G（上限 4.5G 42Mbps）；组合一经订购不可退款；每账户最多 10 张卡，支持携号转台。社区提及的 MeSIM/Xesim 平台导入属非官方渠道，未核验。\n\n复核（2026-11-12）：官网落地页确认——亚洲 24 小时通行证仍 HK$15 起，另有欧洲/美洲 HK$38+、非洲/中东 HK$98+ 的区域通行证；本地数据组合维持 90 天、4.5G 42Mbps；购满 HK$50 免费送 SIM；App 内消费满 HK$15 可得 Club Stamp 积分兑换本地/旅游数据。具体包价（HK$28/38/88/58）沿用 2026-09-27 核验值，未见官方调整。"
+    "en": "### Renewing a Hong Kong number\n\nThe official General Terms §14.5 and the expanded support FAQ were checked on 1 December 2026. Buy another service pack within 365 days of the last purchase. Without a qualifying purchase, the service can be permanently terminated and the number reassigned. Receiving an SMS, keeping the phone powered on or holding an unused pass is not identified as a substitute for buying a pack. Set a reminder before the deadline and retain the purchase record. [General Terms](https://www.clubsim.com.hk/en/clubSim-tnc) and [support FAQ](https://www.clubsim.com.hk/en/support).\n\n### HK$15 renewal is not the same as buying a new SIM\n\nThe Asia pass page lists destination passes at HK$15, so an existing registered customer can compare that pack with the renewal requirement. It does not establish an unconditional HK$15 first-year SIM price. The product page advertises free physical-SIM delivery on HK$50+ purchases, whereas the delivery FAQ says delivery is free without stating that threshold. Neither statement proves a universal HK$50 minimum purchase. Check the actual new-SIM checkout, SIM type and destination address before paying. General Terms §10.1 limits physical-card delivery orders to Hong Kong. [Asia pass product](https://www.clubsim.com.hk/en/asia-roamingpass).\n\n### Three different clocks, with conflicting pass wording\n\nThe number-renewal deadline is 365 days from buying the last pack. A roaming pass provides 24 hours of use after activation. Its unused entitlement has a separate expiry: the Asia product selector says valid for 365 days, while the linked roaming-pass terms describe a 90-day validity/forfeiture rule. Those pages do not explain the discrepancy. Confirm the applicable expiry for your purchased SKU instead of treating 365 days of number retention as 365 days of unlimited data. The linked terms cap speed at 512kbps after 500MB in the day and exclude roaming voice/SMS from that data pass. It is not unlimited full-speed data. [Roaming-pass terms](https://www.clubsim.com.hk/en/asia-roamingpass/tnc).\n\n### Current local and China–Macao packs\n\nThe 1 December product selectors list local data 5GB/HK$28 or 10GB/HK$48, each valid for 90 days. The China–Macao selector now lists 1GB/HK$38, 2GB/HK$48, 5GB/HK$98 and 10GB/HK$168 for 90 days; the older 3GB/HK$88 entry is not in that current selector. The 4.5G monthly local data-and-voice service lists 20GB/HK$58, 40GB/HK$88 and 80GB/HK$128, with advertised local speed up to 42Mbps. These monthly bundles are separate from a HK$15 roaming pass and from keeping the number registered. [Local data](https://www.clubsim.com.hk/en/localdata), [China–Macao data](https://www.clubsim.com.hk/en/china-macau-data24) and [monthly local service](https://www.clubsim.com.hk/en/monthlyplan).\n\n### Registration, visitors and eSIM activation\n\nReal-name registration applies to Club Sim under its Terms §15.5. OFCA tells tourists to use their original travel documents; buying an eSIM does not remove that requirement. A visitor should confirm accepted documents and the operator’s registration process before relying on the number. The delivery FAQ sends eSIM details to the registered email address after full payment. The support guide also describes changing a physical SIM to eSIM in the app using an SMS one-time password and generating a new QR code when moving an existing eSIM. Device support and access to the existing number matter; this review did not perform activation or test roaming SMS. [OFCA registration notice](https://www.ofca.gov.hk/en/consumer_focus/galley/video/index_id_111.html).\n\n### Calls, payment and changes\n\nThe site lists a HK$28 monthly local voice/SMS bundle separately. A local voice bundle does not establish a roaming-call or international-SMS allowance, and buying a data pass does not establish delivery of every third-party verification code. The FAQ lists Visa, Mastercard, UnionPay, Alipay and WeChat Pay on the website, with extra methods in the app. It says confirmed orders cannot be edited or cancelled. Check plan terms, renewal settings and any SIM-change fee before confirming; the previously quoted HK$40 replacement amount was not independently reconfirmed in this pass.\n\nFor a side-by-side decision, see the [Hong Kong number keep-alive guide](/news/hk-sim-keep-alive-guide-2026/). This listing verifies public documentation and distinguishes its contradictions; it does not guarantee future pricing, SIM approval, offshore SMS delivery or a successful order.",
+    "zh": "### 香港号码怎样续期\n\n2026 年 12 月 1 日核对总条款第 14.5 条及展开后的客服 FAQ。上次购买服务组合后，须在 365 天内再次购买组合。超过期限未购包，服务可被永久终止，号码也可能重新分配。官方这两处说明都没有把收一条短信、手机保持开机或账户持有未用通行证列作购包的替代条件。建议提前设置提醒，并保留购买记录。[总条款](https://www.clubsim.com.hk/en/clubSim-tnc)与[客服 FAQ](https://www.clubsim.com.hk/en/support)可交叉核对。\n\n### HK$15 续期与新卡费用分开算\n\n亚洲漫游通行证页面列有 HK$15 的目的地选项，已有实名号码的用户可据此比较续期成本。这个价格不等于新用户首年开卡只需 HK$15。产品页宣传购满 HK$50 免费配送实体卡，配送 FAQ 又写配送免费而没有门槛，两处措辞存在差异，也不足以证明所有新卡订单统一最低收费 HK$50。首单金额、SIM 类型与配送条件应以实际结账为准。总条款第 10.1 条只接受香港地址的实体卡配送订单。[亚洲通行证产品页](https://www.clubsim.com.hk/en/asia-roamingpass)提供当前选项。\n\n### 号码、用量与未用权益各有期限\n\n号码续期看最后购包后的 365 天。日票启用后可使用 24 小时，未启用权益又有自己的到期规则。当前亚洲通行证选项写有效 365 天，所链接的漫游条款却写 90 天期限及未使用权益失效，两处没有解释差异。购买时应要求确认所选 SKU 的适用期限，不能把号码保留 365 天理解成流量可连续用一年。所链接条款还写当日使用达到 500MB 后限速 512kbps，并排除该数据通行证的漫游话音和短信服务，因此不能写成全天无限全速。[通行证条款](https://www.clubsim.com.hk/en/asia-roamingpass/tnc)需与产品页一起看。\n\n### 当前本地与中澳流量组合\n\n本地数据选择器列 5GB/HK$28 与 10GB/HK$48，均为 90 天。中国内地及澳门页面现列 1GB/HK$38、2GB/HK$48、5GB/HK$98、10GB/HK$168，均为 90 天，旧条目中的 3GB/HK$88 已不在当前选择器里。4.5G 本地数据及话音月包则列 20GB/HK$58、40GB/HK$88、80GB/HK$128，本地宣传速度上限为 42Mbps。这些月包与 HK$15 漫游日票分别计价，也不能用套餐有效期替代号码续期规则。[本地数据](https://www.clubsim.com.hk/en/localdata)、[中澳数据](https://www.clubsim.com.hk/en/china-macau-data24)及[本地月包](https://www.clubsim.com.hk/en/monthlyplan)均于本次实际展开选择器核对。\n\n### 访客实名与 eSIM 激活\n\n总条款第 15.5 条要求完成实名登记。香港通讯办提示旅客以本人的原始旅行证件登记，购买 eSIM 也不能免除该要求。访客应在付款前确认运营商接受的证件与办理流程。官网配送 FAQ 说明 eSIM 资料在全额付款后发送到登记邮箱，客服指南还给出 App 内实体卡转 eSIM 的操作，需要接收短信一次性验证码；已有 eSIM 迁往新设备可生成新 QR 码。设备兼容与原号码的可访问状态都要先检查，本次没有实际开卡，也没有测试境外收短信。[通讯办实名提示](https://www.ofca.gov.hk/en/consumer_focus/galley/video/index_id_111.html)说明适用证件原则。\n\n### 通话、支付与订单变更\n\n官网另外列有 HK$28 的本地通话短信月包。本地话音权益不能直接当成漫游语音或国际短信额度，买数据日票也不保证任何第三方验证码都能送达。FAQ 列网站可用 Visa、Mastercard、银联、支付宝及微信支付，App 另有其他方式。已确认订单不能修改或取消，购买前须检查自动续订和适用条款。旧稿所列 HK$40 换卡金额此次未独立复验，不再当作现行固定费用承诺。\n\n与其他保号方案的选择可看[香港号码保号指南](/zh/news/hk-sim-keep-alive-guide-2026/)。这里记录官网事实及其冲突，不保证未来价格、申请通过率、境外验证码送达或实际订单成功。"
   },
   "bestFor": {
-    "en": "Parking a Hong Kong number for under HK$30/year; Greater-China roaming with 90-day validity; residents who want CSL-network quality without a contract",
-    "zh": "每年不到 HK$30 保住香港号码；90 天长有效期的大湾区漫游；想要 CSL 网络品质又不要合约的用户"
+    "en": "Maintaining an existing Hong Kong number with scheduled pack purchases; requires registration and separate first-order checks",
+    "zh": "适合愿意按期购包的香港号码持有人，须实名，首次开卡费用另核"
   },
   "regions": [
     "asia"
@@ -29,12 +29,12 @@
     "zh": "HK$38/GB（中港澳漫游）"
   },
   "validity": {
-    "en": "Keep number: any pack within 365 days (min ~HK$15/year); data packs 90 days; monthly packs 1 month",
-    "zh": "保号：365 天内买任一组合（最低约 HK$15/年）；流量包 90 天；月付包 1 个月"
+    "en": "Number: buy a pack within 365 days; local/China–Macao data: 90 days; Asia pass expiry wording conflicts",
+    "zh": "号码须在 365 天内购包续期；本地与中澳数据 90 天；亚洲日票未用期限有冲突"
   },
   "network": {
-    "en": "4.5G (42Mbps, no 5G)",
-    "zh": "4.5G（42Mbps，无 5G）"
+    "en": "CSL local 4.5G, up to 42Mbps",
+    "zh": "CSL 本地 4.5G，最高 42Mbps"
   },
   "device": "both",
   "hotspot": true,
@@ -42,47 +42,47 @@
   "website": "https://www.clubsim.com.hk/",
   "features": {
     "en": [
-      "Official CSL Mobile prepaid brand (HKT group)",
-      "365-day keep-alive rule, cheapest pack HK$15 (Asia 24h pass)",
-      "Free eSIM delivery by email; physical/eSIM swap in-app",
-      "China-Macau roaming packs with 90-day validity",
-      "MNP supported, up to 10 SIMs per account"
+      "365-day number-renewal rule requires buying a service pack",
+      "Physical SIM and eSIM; compulsory real-name registration",
+      "HK$15 Asia passes with separate usage and expiry conditions",
+      "90-day local and China–Macao data packs",
+      "eSIM details emailed after payment; app supports SIM conversion"
     ],
     "zh": [
-      "CSL Mobile（HKT 旗下）官方储值品牌",
-      "365 天保号规则，最低组合 HK$15（亚洲 24h 通行证）",
-      "eSIM 免卡费邮件即达，实体/eSIM 可 App 内互转",
-      "中澳漫游数据 90 天长有效期",
-      "支持携号转台，每账户最多 10 张卡"
+      "365 天号码续期规则以购买服务组合为条件",
+      "提供实体 SIM 与 eSIM，使用前须实名",
+      "HK$15 亚洲通行证，使用时长与未用期限分开计算",
+      "本地及中澳数据组合有效期 90 天",
+      "付款后邮件发送 eSIM 资料，App 支持转卡操作"
     ]
   },
   "plans": [
     {
       "name": {
-        "en": "Asia data roaming pass (24h)",
-        "zh": "亚洲数据漫游通行证（24 小时）"
+        "en": "Asia roaming pass",
+        "zh": "亚洲漫游通行证"
       },
       "data": {
-        "en": "24h unlimited full-speed",
-        "zh": "24 小时全速数据"
+        "en": "500MB then 512kbps/day under linked terms",
+        "zh": "链接条款为每日 500MB 后限速 512kbps"
       },
       "validity": {
-        "en": "24 hours",
-        "zh": "24 小时"
+        "en": "24h usage; unused expiry 365/90-day conflict",
+        "zh": "使用 24 小时；未用期限有 365/90 天冲突"
       },
       "price": {
         "en": "HK$15+",
-        "zh": "HK$15 起"
+        "zh": "HK$15+"
       }
     },
     {
       "name": {
         "en": "Local data 5GB",
-        "zh": "本地数据服务 5GB"
+        "zh": "本地数据 5GB"
       },
       "data": {
-        "en": "5GB full-speed local",
-        "zh": "5GB 全速本地数据"
+        "en": "5GB local data",
+        "zh": "5GB 本地数据"
       },
       "validity": {
         "en": "90 days",
@@ -95,12 +95,30 @@
     },
     {
       "name": {
-        "en": "Local voice & SMS pack",
-        "zh": "本地通话及短信组合"
+        "en": "Local data 10GB",
+        "zh": "本地数据 10GB"
       },
       "data": {
-        "en": "No data; unlimited local calls + $6 SMS credit",
-        "zh": "不含数据；无限本地通话+附送 $6 短信"
+        "en": "10GB local data",
+        "zh": "10GB 本地数据"
+      },
+      "validity": {
+        "en": "90 days",
+        "zh": "90 天"
+      },
+      "price": {
+        "en": "HK$48",
+        "zh": "HK$48"
+      }
+    },
+    {
+      "name": {
+        "en": "Local voice/SMS bundle",
+        "zh": "本地话音短信月包"
+      },
+      "data": {
+        "en": "Local voice; SMS subject to bundle terms",
+        "zh": "本地话音，短信按组合条款"
       },
       "validity": {
         "en": "1 month",
@@ -113,12 +131,12 @@
     },
     {
       "name": {
-        "en": "China Mainland & Macao roaming 1GB",
-        "zh": "中国内地及澳门漫游数据 1GB"
+        "en": "China–Macao data 1GB",
+        "zh": "中澳数据 1GB"
       },
       "data": {
-        "en": "1GB high-speed roaming",
-        "zh": "1GB 高速漫游数据"
+        "en": "1GB roaming data",
+        "zh": "1GB 漫游数据"
       },
       "validity": {
         "en": "90 days",
@@ -131,30 +149,66 @@
     },
     {
       "name": {
-        "en": "China Mainland & Macao roaming 3GB",
-        "zh": "中国内地及澳门漫游数据 3GB"
+        "en": "China–Macao data 2GB",
+        "zh": "中澳数据 2GB"
       },
       "data": {
-        "en": "3GB high-speed roaming",
-        "zh": "3GB 高速漫游数据"
+        "en": "2GB roaming data",
+        "zh": "2GB 漫游数据"
       },
       "validity": {
         "en": "90 days",
         "zh": "90 天"
       },
       "price": {
-        "en": "HK$88",
-        "zh": "HK$88"
+        "en": "HK$48",
+        "zh": "HK$48"
       }
     },
     {
       "name": {
-        "en": "Local data+voice 20GB",
-        "zh": "本地数据及通话 20GB"
+        "en": "China–Macao data 5GB",
+        "zh": "中澳数据 5GB"
       },
       "data": {
-        "en": "20GB @42Mbps then throttled + unlimited local calls",
-        "zh": "20GB@42Mbps 后降速+无限本地通话"
+        "en": "5GB roaming data",
+        "zh": "5GB 漫游数据"
+      },
+      "validity": {
+        "en": "90 days",
+        "zh": "90 天"
+      },
+      "price": {
+        "en": "HK$98",
+        "zh": "HK$98"
+      }
+    },
+    {
+      "name": {
+        "en": "China–Macao data 10GB",
+        "zh": "中澳数据 10GB"
+      },
+      "data": {
+        "en": "10GB roaming data",
+        "zh": "10GB 漫游数据"
+      },
+      "validity": {
+        "en": "90 days",
+        "zh": "90 天"
+      },
+      "price": {
+        "en": "HK$168",
+        "zh": "HK$168"
+      }
+    },
+    {
+      "name": {
+        "en": "Monthly local data/voice 20GB",
+        "zh": "本地数据话音月包 20GB"
+      },
+      "data": {
+        "en": "20GB at 4.5G speed plus local voice",
+        "zh": "20GB 4.5G 数据及本地话音"
       },
       "validity": {
         "en": "1 month",
@@ -164,46 +218,82 @@
         "en": "HK$58",
         "zh": "HK$58"
       }
+    },
+    {
+      "name": {
+        "en": "Monthly local data/voice 40GB",
+        "zh": "本地数据话音月包 40GB"
+      },
+      "data": {
+        "en": "40GB at 4.5G speed plus local voice",
+        "zh": "40GB 4.5G 数据及本地话音"
+      },
+      "validity": {
+        "en": "1 month",
+        "zh": "1 个月"
+      },
+      "price": {
+        "en": "HK$88",
+        "zh": "HK$88"
+      }
+    },
+    {
+      "name": {
+        "en": "Monthly local data/voice 80GB",
+        "zh": "本地数据话音月包 80GB"
+      },
+      "data": {
+        "en": "80GB at 4.5G speed plus local voice",
+        "zh": "80GB 4.5G 数据及本地话音"
+      },
+      "validity": {
+        "en": "1 month",
+        "zh": "1 个月"
+      },
+      "price": {
+        "en": "HK$128",
+        "zh": "HK$128"
+      }
     }
   ],
   "plansNote": {
-    "en": "Packs re-verified on clubsim.com.hk 2026-11-12: Asia 24h pass still from HK$15 (the cheapest keep-alive), Europe/Americas passes HK$38+, Africa/Middle East HK$98+, local data 90 days at 4.5G 42Mbps, free SIM delivery on HK$50+ purchases. Per-pack figures (HK$28 local 5GB, HK$38/88 China-Macau roaming, HK$58 20GB monthly) were last verified 2026-09-27; the 11-12 landing pages show nothing contradicting them.",
-    "zh": "2026-11-12 复核 clubsim.com.hk：亚洲 24h 通行证仍 HK$15 起（最低保号成本不变），欧洲/美洲通行证 HK$38+、非洲/中东 HK$98+，本地数据 90 天、4.5G 42Mbps，购满 HK$50 免费送 SIM。具体包价（本地 5GB HK$28、中澳漫游 HK$38/88、月付 20GB HK$58）上次核验为 2026-09-27，11-12 落地页未见矛盾。"
+    "en": "Verified 1 December 2026 using live product selectors and linked terms. Prices are HKD; the existing USD card-display estimate is approximate. HK$15 is a pack price, not a guaranteed new-SIM total. Asia selector says 365 days; linked terms say 90 days and 500MB/day before 512kbps. Product-page HK$50 delivery threshold conflicts with FAQ free-delivery wording. Confirm the actual SKU and checkout.",
+    "zh": "2026 年 12 月 1 日展开官网选择器及条款复核，报价币种为港币，目录美元起价仅为既有粗略换算。HK$15 是组合价，不保证新卡总价。亚洲页写 365 天，链接条款写 90 天及每日 500MB 后 512kbps；产品页 HK$50 免邮门槛与 FAQ 免费配送措辞有差异，购买前确认实际 SKU 与订单。"
   },
   "pros": {
     "en": [
-      "365-day keep-alive with packs from HK$15 — one of the cheapest HK number parking options",
-      "No contract, no admin fee, packs on demand",
-      "Free eSIM by email; in-app physical/eSIM swap",
-      "90-day China-Macau roaming packs usable in the mainland",
-      "CSL network with VoLTE/VoWiFi and MNP"
+      "Number-renewal rule published in terms and support FAQ",
+      "HK$15 pack options for existing customers to compare",
+      "90-day local and China–Macao data options",
+      "eSIM email delivery and in-app conversion documented"
     ],
     "zh": [
-      "365 天保号+HK$15 起组合——香港号码停靠成本最低档之一",
-      "无合约无行政费，组合随买随用",
-      "eSIM 免费邮件即达，App 内自助互转",
-      "中澳漫游 90 天长有效期，内地可用",
-      "CSL 网络，支持 VoLTE/VoWiFi 与携号转台"
+      "号码续期规则可对照总条款与客服 FAQ",
+      "已有号码可比较 HK$15 组合的续期成本",
+      "本地与中澳数据提供 90 天档",
+      "官网说明邮件交付 eSIM 与 App 内转卡流程"
     ]
   },
   "cons": {
     "en": [
-      "HK$50 minimum charge on new-SIM orders",
-      "Mandatory real-name registration (HK law); unregistered SIMs suspended",
-      "No 5G — capped at 4.5G 42Mbps",
-      "Local voice pack excludes roaming voice and international calls",
-      "Packs non-refundable; number permanently recycled after 365 idle days"
+      "Mandatory registration; eSIM does not waive identity checks",
+      "Asia pass unused-validity wording conflicts across official pages",
+      "Linked Asia terms throttle after 500MB/day; no unlimited full-speed promise",
+      "HK$50 delivery threshold and FAQ wording differ; first order needs a live quote",
+      "SMS receipt alone is not the purchase activity required for renewal",
+      "Missing the purchase deadline risks permanent termination; orders cannot be edited/cancelled"
     ],
     "zh": [
-      "新卡订单最低收费 HK$50",
-      "实名登记强制（香港法例），未登记停机",
-      "暂无 5G，上限 4.5G 42Mbps",
-      "本地通话组合不含漫游语音与国际长途",
-      "组合不可退款；365 天不购组合号码永久回收"
+      "强制实名，eSIM 不能免除身份登记",
+      "亚洲通行证未用期限在官网两处说法不同",
+      "亚洲链接条款为每日 500MB 后限速，不能承诺无限全速",
+      "HK$50 配送门槛与 FAQ 措辞不同，首次订单须看结账",
+      "仅接收短信不能替代保号要求的购包行为",
+      "错过购包期限可能永久停用，已确认订单不可修改或取消"
     ]
   },
   "featured": false,
-  "updatedAt": "2026-11-12T00:00:00",
+  "updatedAt": "2026-12-01",
   "ipProfile": {
     "country": {
       "en": "Hong Kong SAR (in HK); roaming exits per destination network",
@@ -214,6 +304,16 @@
     "note": {
       "en": "CSL Mobile is a Hong Kong MNO: in Hong Kong, data exits on CSL's own mobile network. Roaming exits follow the visited network (China roaming rides mainland operators via CSL's roaming agreements); no public data on the landing IP type while roaming in the mainland.",
       "zh": "CSL Mobile 为香港自有网络运营商：在港数据出口为 CSL 自家移动网络。漫游时出口随落地网络（内地漫游经 CSL 漫游协议走内地运营商）；内地漫游时的落地 IP 性质无公开口径。"
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Club Sim Hong Kong | HK$15 Packs & 365-Day Renewal",
+      "zh": "Club Sim 香港保号，365 天购包续期与 eSIM 实名"
+    },
+    "description": {
+      "en": "Keep a Hong Kong number by buying a pack within 365 days. Compare HK$15 renewal packs, visitor registration, eSIM setup and conflicting pass expiry terms.",
+      "zh": "香港 Club Sim 保号须在 365 天内再次购包，HK$15 组合不等于新卡总价。核对访客实名、eSIM 激活、中澳流量现价及日票期限冲突。"
     }
   }
 }
