@@ -36,7 +36,7 @@ Each profile carries a confidence label: verified, likely, uncertain or communit
 
 - [Airalo](/sims/airalo/) — roaming architecture; exits commonly observed in Singapore, France or the US, often on hosting-provider networks (datacenter, verified by academic measurement)
 - [Holafly](/sims/holafly/) — official FAQ admits foreign IPs; community reports Singapore exits on some plans
-- [giffgaff](/sims/giffgaff/), [VOXI](/sims/voxi/), [Lebara](/sims/lebara-uk/) — UK MVNOs that home-route traffic: your exit stays a UK mobile IP even when roaming
+- [giffgaff](/sims/giffgaff/), [VOXI](/sims/voxi/), [Lebara](/sims/lebara-uk/) — some routes may exit in the UK. The number alone cannot establish the roaming exit.
 - [CMLink UK](/sims/cmlink-uk/) — UK mobile IP in the UK; community reports Hong Kong breakout when roaming in mainland China
 - [eSIM.GG](/sims/esim-gg/) — Estonian mobile exit; community reports the free promotional eSIM lands on a French IP
 - [Hotlink](/sims/hotlink/) — genuine Malaysia mobile IP (Maxis network), community-verified with speedtest
@@ -55,7 +55,7 @@ These are the questions users actually search for. Answers combine academic meas
 
 **Roamless IP address?** Users consistently report three regional breakout nodes — Europe (Belgium/France), USA (Ashburn) and Singapore — auto-selected by the network, not by you. The "Singapore residential IP" claim from our earlier community notes could not be verified; type remains unknown.
 
-**UK MVNOs (giffgaff, VOXI, Lebara, Tesco)**: home-routed — the exit is a genuine UK mobile IP wherever you roam. This is why UK keep-alive numbers are also the go-to tool for UK-IP account registration.
+**UK networks (giffgaff/VOXI/Lebara/Tesco)**: home routing is not guaranteed in every destination. Check the mobile data exit with Wi-Fi and VPN disabled and repeat when the roaming partner changes.
 
 ## How to check your own eSIM exit IP
 

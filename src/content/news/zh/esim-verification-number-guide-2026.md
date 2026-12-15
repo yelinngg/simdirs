@@ -23,7 +23,7 @@ tags: [接码, 指南, esim]
 [USIMS](/zh/sims/usims/)：新用户免费 eSIM + 美/欧 1GB 流量，200+ 国永久低速兜底；社区实测免费卡落地**法国原生 IP**（未核实）。App 制、须外版 eSIM 手机（国行与 5ber/eSTK 被拦截）。
 
 **场景三：要英国 +44 号码**
-英国保号三件套按成本排：[giffgaff](/zh/sims/giffgaff/)（一年约 £0.6，发条短信保号 180 天窗口）> [VOXI](/zh/sims/voxi/)（£5/180 天，有提前提醒）> [CTExcel](/zh/sims/ctexcel-uk/)（查余额短信免费续期，且是华人卡、有中国副号）。英国卡的优势是**归国路由：漫游到哪出口都是真英国移动 IP**——号码国家和 IP 国家永远一致，这是接码场景的最强组合。详见[英国保号卡完全指南](/zh/news/uk-sim-keep-alive-guide-2026/)。
+英国保号可对比 [giffgaff](/zh/sims/giffgaff/)、[VOXI](/zh/sims/voxi/) 和 [CTExcel](/zh/sims/ctexcel-uk/)。VOXI 的 180 天看有效使用，不是每半年固定交 £5；90 天从停机通知起算。号码归属地不保证漫游出口或验证码送达。详见[英国保号指南](/zh/news/uk-sim-keep-alive-guide-2026/)。
 
 **场景四：亚洲号码**
 [3HK DIY](/zh/sims/3hk-diy/)（香港 +852，官方本地卡、实名后可收码）；[esim.cc](/zh/sims/esimcc/)（中国方向流量卡，社区口径落地香港）；[CMLink UK](/zh/sims/cmlink-uk/)（英国号+中国副号双号方案，内地收码走副号）。

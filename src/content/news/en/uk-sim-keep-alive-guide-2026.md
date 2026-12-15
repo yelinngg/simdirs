@@ -11,7 +11,7 @@ Before leaving the UK for good, the biggest risk to your British number is silen
 ## Keep-alive rules at a glance
 
 - [giffgaff](/sims/giffgaff/) (O2): any account activity in **180 days** — sending one £0.30 text counts. ~£0.60/year
-- [VOXI](/sims/voxi/) (Vodafone): activity every **180 days**, £5 minimum top-up, reminder SMS ~90 days before expiry
+- [VOXI](/sims/voxi/): 180 days without a plan purchase, top-up or chargeable outbound activity may trigger suspension. The 90 days run from the suspension notice. At 270 days of inactivity you risk losing the number and credit.
 - [Three](/sims/three-uk/): PAYG needs one chargeable event per **180 days** — one text is enough
 - [CTExcel](/sims/ctexcel-uk/) (EE, China Telecom): any chargeable event in **180 days** on the 180-day packs — texting BAL to 888 for a balance check counts. Its 30-day rolling bundles are stricter, at 90 days. Zero extra cost
 - [Tesco Mobile](/sims/tesco-mobile/) (O2): usage once every **6 months** — the loosest cadence, but note this is the official disconnection clause: exceeding it can forfeit both number and credit
@@ -24,7 +24,7 @@ Before leaving the UK for good, the biggest risk to your British number is silen
 
 ## Choose by scenario
 
-**Pure parking (a few verification SMS a year)**: giffgaff wins outright — two £0.30 texts a year, and prepaid credit sits indefinitely. Runners-up: VOXI (proactive reminder SMS makes it hard to miss) and CTExcel (free balance-check SMS renews the window).
+**Pure parking (a few verification SMS a year)**: giffgaff wins outright — two £0.30 texts a year, and prepaid credit sits indefinitely. Set a reminder for VOXI before suspension. Check the specific CTExcel plan before relying on its inactivity window.
 
 **Parking + China roaming data**: CMLink or CTExcel. CMLink adds 5G and a reported Hong Kong residential IP landing; CTExcel is cheaper per GB on a 180-day cycle. Full breakdown in [CMLink vs CTExcel compared](/news/cmlink-vs-ctexcel-uk-comparison-2026/).
 
@@ -35,7 +35,7 @@ Before leaving the UK for good, the biggest risk to your British number is silen
 ## Failure-mode ranking
 
 1. Tesco Mobile (6-month window)
-2. giffgaff / VOXI / Three / CTExcel / Vodafone (180-day window; VOXI and CTExcel send official reminders)
+2. giffgaff / VOXI / Three / CTExcel / Vodafone (see the individual rules above; the VOXI 90-day period starts with the suspension notice)
 3. Lebara (two-layer protection: credit can lapse without losing the number)
 4. iD Mobile / CMLink one-off bundles / CTE (90/30-day windows — calendar reminders required)
 

@@ -4,118 +4,180 @@
     "zh": "VOXI"
   },
   "tagline": {
-    "en": "Free first month with UNiDAYS, 180 days between uses",
-    "zh": "UNiDAYS 学生首月免费，180 天用一次保号"
+    "en": "£10 for 30 days; what counts as use after cancellation",
+    "zh": "£10 起，停订后哪些操作能保号？"
   },
   "description": {
-    "en": "VOXI is Vodafone UK's sub-brand MVNO on Vodafone's network. Pick eSIM directly at checkout; keep-alive works like giffgaff's — any balance change (call, SMS, top-up) extends the number by 180 days, minimum top-up £5. Hidden perk: a student offer verified through UNiDAYS can land the first month free (e.g. 80GB for £10/month with month 1 free; Chinese edu emails have been reported to pass verification; UCAS and promo SIM-pack routes also appear) — cancel before day 30 to drop to PAYG.",
-    "zh": "VOXI是沃达丰英国子品牌虚商，走Vodafone网络。下单时可直接选eSIM；保号逻辑与giffgaff相同——任意余额变动（通话、短信、充值）即延长180天，最低充值5英镑。隐藏福利：通过UNiDAYS学生认证可获首月0元（如10镑/月80GB档首月免费，国内教育邮箱也有通过案例；另有UCAS与促销SIM包入口）——临近30天时取消，之后以Paygo状态低成本保号。"
+    "en": "VOXI runs on Vodafone UK. The £10 rolling plan has a standard 20GB for 30 days. After 180 days without qualifying use your service may be suspended. Receiving messages alone is not qualifying use.",
+    "zh": "VOXI 使用英国 Vodafone 网络，£10 标准套餐含 20GB，按 30 天续订。连续 180 天无合资格活动可能停机，不能只靠接收短信保号。"
   },
   "details": {
-    "en": "VOXI rides Vodafone UK's network (the same coverage and 5G as the parent), which makes it the cheapest clean way onto a top-tier UK network: Pay-as-you-go keep-alive needs any balance change per 180 days, minimum top-up £5, with an SMS warning ~90 days before expiry.\n\nThe documented student route: verify student status via UNiDAYS (the old £20-plan-page entry point is stale; UCAS and promo SIM-pack routes also exist) (Chinese edu addresses have been reported to pass — though at least one reviewer's attempt failed, so treat it as environment-sensitive), receive a discount code, apply it so the first month totals £0, choose eSIM, fill in personal details — the birth date you enter doubles as the PDF password protecting the eSIM QR code emailed to you — then bind a payment card and cancel before day 30 to drop to a bare PAYG keep-alive state; any activity in the following 150 days renews the 180-day window. Failed student verification just means paying normal PAYG rates — still low-cost.\n\nTrade-offs shared with all MVNOs: data priority sits below Vodafone's own subscribers, so mainland-China roaming experience can lag the parent network; and the free-month offer is a limited-time promo that may vanish.",
-    "zh": "VOXI 走 Vodafone 英国网络（覆盖与 5G 规格与母公司一致），是登上英国一线网络最便宜的干净途径：Paygo 保号只需每 180 天任意一次余额变动，最低充值 5 英镑，到期前约 90 天还会收到短信提醒，不容易失手。\n\n实测过的学生路线：通过 UNiDAYS 完成学生验证（旧的 20 英镑套餐页入口已过时，另有 UCAS 与促销 SIM 包入口；国内教育邮箱有通过案例，但也有实测失败的记录，成功与否与环境相关），获得优惠码应用后首月 0 元；随后选 eSIM、填写个人信息——注意生日同时是邮件发来的 eSIM 二维码 PDF 的密码——绑卡后在临近第 30 天时取消套餐，落到空套餐的 Paygo 保号状态，其后 150 天内再产生任意一次变动即可把 180 天窗口续满。\n\n学生验证失败也不亏：按正常 Paygo 资费持有，成本仍然很低。\n\n与其他虚商相同的取舍：数据优先级低于 Vodafone 本网用户，中国大陆漫游体验可能不及 Vodafone 本尊；首月免费属限时活动，可能随时下线，办理前先确认活动仍在。"
+    "en": "### What happens when you stop renewing?\n\nStopping the subscription and losing the number are different events. Under sections 5(b)(ii) and 5(c) of the [VOXI agreement](https://assets.ctfassets.net/49k3mgcbymb9/5w9efRVyncm0pfFUgbLDZE/742bf8f7f22d71c0dd54d693e6f614c1/VOXI_PDF_DOC_-_v17_-_voxi_terms_and_conditions.pdf), buying a plan, topping up or making a chargeable outbound transaction counts as use. Log the last qualifying transaction and set your own reminder before day 180. An incoming verification text, a balance check or a free call does not establish that the timer restarted.\n\nVOXI may suspend the line after 180 consecutive days without qualifying use. If it does, it says it will text you. The next 90 days run from that message; this is not a promised warning 90 days before suspension. The notice lists buying a plan, topping up, a chargeable call other than 191, a paid text or using data. Failure to act within that period or 270 days of inactivity can mean disconnection and loss of credit. Do not count on uninterrupted service until day 270.\n\n### Budget for the renewal price\n\nThe [SIM-only page](https://www.voxi.co.uk/sim-only-plans) shows 60GB on the £10 card, but the small print dates the end of that promotion to 27 January 2026, already past. Budget for 20GB unless checkout confirms otherwise. The earlier £12 and £20 triple-data promotions ended in November. A first month at no charge is not a standard student entitlement.\n\nSelected UK social apps require general data to remain available. Voice and video calls, third-party adverts and outside links can consume your allowance. Check roaming separately before travelling. The entry price is a plan charge, not an annual number-retention fee.",
+    "zh": "### 停止续订后，号码还能保留多久？\n\n取消套餐和失去号码是两件事。按 [VOXI 服务条款](https://assets.ctfassets.net/49k3mgcbymb9/5w9efRVyncm0pfFUgbLDZE/742bf8f7f22d71c0dd54d693e6f614c1/VOXI_PDF_DOC_-_v17_-_voxi_terms_and_conditions.pdf) 第 5(b)(ii) 和 5(c) 条，买套餐、充值或产生计费的主动通信都属于有效使用。建议记下上一次符合条件的交易日期，在第 180 天之前自行设提醒。只收验证码、查询余额或拨打免费电话，都不能据此认定保号周期已经重置。\n\n连续 180 天无有效使用，运营商可能暂停服务。因闲置暂停时，条款写明会发短信通知，之后的 90 天从通知发出时算起，并非承诺在停机前 90 天预警。通知列出的补救方式包括购买套餐、充值、拨打收费电话（不含 191）、发收费短信或使用数据。收到通知后 90 天内仍未行动，或连续 270 天不使用，号码会被断开，余额也会失去。不要把 270 天当成保证能正常收短信的期限。\n\n### 续费预算按标准流量算\n\n[官网套餐页](https://www.voxi.co.uk/sim-only-plans) 的 £10 档展示 60GB，但页脚写的促销截止日是已经过去的 2026 年 1 月 27 日。下单前若看不到新的有效条款，按标准 20GB 计算更稳妥。此前 £12 和 £20 档的三倍流量活动已于 11 月结束。学生身份也不等于一定能免首月费用。\n\n英国指定社交应用免流的前提是还有通用流量。语音和视频通话、第三方广告和外链可能消耗流量；出境前要另查漫游资费。目录起价是购买套餐的价格，不是每年的保号费。"
   },
   "bestFor": {
-    "en": "Budget hunters with a UNiDAYS-verifiable student account who want Vodafone-grade coverage at PAYG keep-alive cost.",
-    "zh": "有可过UNiDAYS验证的学生账号、想以Paygo保号成本用上沃达丰级别网络的性价比用户。"
+    "en": "UK users who want a rolling plan and can track paid activity.",
+    "zh": "适合按月灵活用卡、能自行记录有效活动日期的用户。"
   },
   "regions": [
     "europe"
   ],
   "coverage": 1,
-  "plansFrom": 5,
+  "plansFrom": 12.87,
   "dataFrom": {
-    "en": "Pay per use",
-    "zh": "按次计费"
+    "en": "20GB standard",
+    "zh": "标准 20GB"
   },
   "validity": {
-    "en": "180 days per activity",
-    "zh": "每次使用 180 天"
+    "en": "30-day plan; 180-day inactivity rule",
+    "zh": "套餐 30 天；180 天不活跃规则"
   },
   "network": {
     "en": "Vodafone (4G/5G)",
     "zh": "Vodafone (4G/5G)"
   },
-  "device": "esim",
+  "device": "both",
   "hotspot": true,
   "rating": 3.9,
   "website": "https://www.voxi.co.uk/",
   "features": {
     "en": [
-      "Vodafone UK network quality incl. 5G",
-      "Any balance change per 180 days keeps the number",
-      "eSIM selectable directly at checkout",
-      "Hidden edu-email offer: first month free (regional/env-sensitive)"
+      "Vodafone UK 4G/5G",
+      "Physical SIM or eSIM",
+      "30-day rolling plans"
     ],
     "zh": [
-      "Vodafone英国网络与5G覆盖",
-      "每180天任意余额变动即可保号",
-      "下单可直接选eSIM",
-      "教育邮箱隐藏福利：首月0元（成功与否与环境相关）"
+      "Vodafone 英国 4G/5G",
+      "实体 SIM 或 eSIM",
+      "30 天滚动续订"
     ]
   },
   "plans": [
     {
       "name": {
-        "en": "PAYG keep-alive",
-        "zh": "Paygo保号"
+        "en": "UK standard",
+        "zh": "英国标准套餐"
       },
       "data": {
-        "en": "Pay per use",
-        "zh": "按量计费"
+        "en": "20GB",
+        "zh": "20GB"
       },
       "validity": {
-        "en": "180 days per activity (min top-up £5)",
-        "zh": "每次余额变动后180天（最低充值5英镑）"
+        "en": "30 days",
+        "zh": "30 天"
       },
       "price": {
-        "en": "From £10/mo (20GB, unlimited social media; eSIM, price-locked); 3x-data promo: £12/mo 25GB→75GB and £20/mo 100GB→300GB, ends 26 Nov 2026",
-        "zh": "£10/月起（20GB，不限社媒；eSIM，价格锁定）；3倍流量促销：£12/月 25GB→75GB、£20/月 100GB→300GB，至2026-11-26"
+        "en": "£10",
+        "zh": "£10"
+      }
+    },
+    {
+      "name": {
+        "en": "UK standard",
+        "zh": "英国标准套餐"
+      },
+      "data": {
+        "en": "25GB",
+        "zh": "25GB"
+      },
+      "validity": {
+        "en": "30 days",
+        "zh": "30 天"
+      },
+      "price": {
+        "en": "£12",
+        "zh": "£12"
+      }
+    },
+    {
+      "name": {
+        "en": "UK standard",
+        "zh": "英国标准套餐"
+      },
+      "data": {
+        "en": "35GB",
+        "zh": "35GB"
+      },
+      "validity": {
+        "en": "30 days",
+        "zh": "30 天"
+      },
+      "price": {
+        "en": "£15",
+        "zh": "£15"
+      }
+    },
+    {
+      "name": {
+        "en": "UK standard",
+        "zh": "英国标准套餐"
+      },
+      "data": {
+        "en": "100GB",
+        "zh": "100GB"
+      },
+      "validity": {
+        "en": "30 days",
+        "zh": "30 天"
+      },
+      "price": {
+        "en": "£20",
+        "zh": "£20"
+      }
+    },
+    {
+      "name": {
+        "en": "UK standard",
+        "zh": "英国标准套餐"
+      },
+      "data": {
+        "en": "Unlimited",
+        "zh": "不限量"
+      },
+      "validity": {
+        "en": "30 days",
+        "zh": "30 天"
+      },
+      "price": {
+        "en": "£35",
+        "zh": "£35"
       }
     }
   ],
   "plansNote": {
-    "en": "PAYG terms per VOXI official site (2026-03 review); the UNiDAYS student offer is promotional and unverified for all regions — failures reported.",
-    "zh": "Paygo规则按VOXI官网（2026-03盘点）；UNiDAYS学生优惠属限时活动，非所有环境可用——有失败记录。"
+    "en": "Checked 15 Dec 2026. £10 ≈ US$12.87 at ECB rates on 14 Dec. The £5 PayPal discount is for eligible new users only, once, until 16:00 on 31 Dec 2026 or 6,000 redemptions, whichever comes first. Normal renewal price applies.",
+    "zh": "2026-12-15 核对。按 12 月 14 日欧洲央行参考汇率，£10 约合 12.87 美元。PayPal 首月减 £5 仅限符合条件的新客，每人一次，至 2026 年 12 月 31 日 16:00 或满 6,000 次兑换，以先到者为准。续订恢复原价。"
   },
   "pros": {
     "en": [
-      "Parent-grade Vodafone coverage and 5G at sub-brand prices",
-      "Same easy 180-day keep-alive as giffgaff",
-      "eSIM chosen at checkout, no CS call needed",
-      "Potential first month free via UNiDAYS student verification"
+      "No long contract",
+      "Top-ups count as activity"
     ],
     "zh": [
-      "以子品牌价格获得母公司级Vodafone覆盖与5G",
-      "与giffgaff同款的180天保号逻辑，简单",
-      "下单直接选eSIM，无需找客服",
-      "UNiDAYS学生认证有机会首月0元"
+      "无长期合约",
+      "充值属于有效活动"
     ]
   },
   "cons": {
     "en": [
-      "MVNO data priority below Vodafone's own customers",
-      "UNiDAYS free-month route is environment-sensitive and may fail",
-      "Promotional offers can be withdrawn at any time"
+      "Inbound texts alone do not count",
+      "UK app allowances have exclusions",
+      "Disconnection forfeits remaining credit"
     ],
     "zh": [
-      "虚商数据优先级低于Vodafone本网用户",
-      "UNiDAYS首月0元路线对环境敏感，有失败案例",
-      "促销活动随时可能下线"
+      "只收短信不算有效活动",
+      "英国指定应用免流有例外",
+      "断号后剩余余额作废"
     ]
   },
   "featured": false,
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-15",
   "ipProfile": {
-    "country": {
-      "en": "GB (UK exit when roaming, home-routed via Vodafone UK)",
-      "zh": "英国 GB（漫游时仍从英国出口，经 Vodafone UK 回传）"
-    },
     "type": "mobile",
-    "confidence": "medium",
+    "confidence": "unverified",
     "note": {
-      "en": "VOXI is powered by Vodafone UK's network and core. A motorhome forum thread verified that Vodafone UK SIMs roaming in Portugal keep a UK IP (iPlayer streaming worked); an editorial eSIM guide also lists VOXI among UK networks giving a UK IP abroad.",
-      "zh": "VOXI 用 Vodafone 英国网与核心网。房车论坛帖子实测 Vodafone UK 在葡萄牙漫游仍为英国 IP（iPlayer 可用），另有 eSIM 指南把 VOXI 列为漫游给英国 IP 的运营商。"
+      "en": "Roaming exit location depends on the actual route. A UK number does not guarantee a UK IP.",
+      "zh": "漫游出口取决于实际路由，英国号码不保证使用英国 IP。"
     }
   }
 }

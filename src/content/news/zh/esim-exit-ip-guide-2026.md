@@ -36,7 +36,7 @@ tags: [esim, ip, 教程]
 
 - [Airalo](/zh/sims/airalo/)——漫游架构；出口常见新加坡、法国或美国，且多落在主机商网络（机房 IP，学术测量已核实）
 - [Holafly](/zh/sims/holafly/)——官方 FAQ 承认外国 IP；社区报告部分套餐落地新加坡
-- [giffgaff](/zh/sims/giffgaff/)、[VOXI](/zh/sims/voxi/)、[Lebara](/zh/sims/lebara-uk/)——英国虚商，流量归国路由：漫游时出口仍是英国移动 IP
+- [giffgaff](/zh/sims/giffgaff/)、[VOXI](/zh/sims/voxi/)、[Lebara](/zh/sims/lebara-uk/)——部分漫游线路可能经英国回传，出口不能只看号码归属地。
 - [CMLink UK](/zh/sims/cmlink-uk/)——英国用英国移动 IP；社区报告在中国大陆漫游时经香港出口
 - [eSIM.GG](/zh/sims/esim-gg/)——爱沙尼亚移动出口；社区报告免费促销卡落地法国 IP
 - [Hotlink](/zh/sims/hotlink/)——真马来西亚移动 IP（Maxis 网络），社区实测 Speedtest 佐证
@@ -55,7 +55,7 @@ tags: [esim, ip, 教程]
 
 **Roamless 的 IP？** 用户口径一致：三个区域出口节点——欧洲（比利时/法国）、美国（Ashburn）、新加坡，由网络自动分配、用户不可选。「新加坡住宅 IP」的早期社区说法未能核实，性质按未知处理。
 
-**英国虚商（giffgaff/VOXI/Lebara/Tesco）**：归国路由——漫游到哪出口都是真英国移动 IP。这也是英国保号卡同时被当作「英国 IP 注册工具」的原因。
+**英国移动网络（giffgaff/VOXI/Lebara/Tesco）**：归国路由不是所有目的地的保证。关闭 Wi-Fi 和 VPN 后再核对移动数据出口，换漫游合作网络后应重新确认。
 
 ## 如何自查 eSIM 出口 IP
 

@@ -23,7 +23,7 @@ Registering for ChatGPT, Google, banks or overseas platforms often fails with a 
 [USIMS](/sims/usims/): free eSIM for new users with 1GB in the USA/Europe plus permanent low-speed data in 200+ countries; community reports a French native IP on the free card (unverified). App-only, requires an international eSIM phone — China-market iPhones and 5ber/eSTK adapters are blocked.
 
 **Scenario 3: a UK +44 number**
-UK keep-alive cards by cost: [giffgaff](/sims/giffgaff/) (~£0.60/year, one text per 180 days) > [VOXI](/sims/voxi/) (£5/180 days, proactive reminders) > [CTExcel](/sims/ctexcel-uk/) (free balance-check SMS renews the window, Chinese-community line with a Chinese secondary number). The UK advantage: **home routing means the exit is a genuine UK mobile IP wherever you roam** — number country and IP country always match, the strongest combination for verification. Full rules in the [UK keep-alive guide](/news/uk-sim-keep-alive-guide-2026/).
+Compare [giffgaff](/sims/giffgaff/), [VOXI](/sims/voxi/) and [CTExcel](/sims/ctexcel-uk/). VOXI checks qualifying activity within 180 days, not a fixed £5 fee. The 90-day period follows notice of suspension. A UK number guarantees neither a UK roaming exit nor code delivery. See the [UK guide](/news/uk-sim-keep-alive-guide-2026/).
 
 **Scenario 4: Asian numbers**
 [3HK DIY](/sims/3hk-diy/) (Hong Kong +852, official local card, receives codes after real-name registration); [esim.cc](/sims/esimcc/) (China-oriented data eSIM, community-reported Hong Kong landing); [CMLink UK](/sims/cmlink-uk/) (UK number + Chinese secondary number for mainland SMS).
