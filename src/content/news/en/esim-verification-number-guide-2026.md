@@ -8,6 +8,8 @@ tags: [verification, guide, esim]
 
 Registering for ChatGPT, Google, banks or overseas platforms often fails with a +86 number — rejected or codes never arrive. Public SMS-receive sites use numbers already flagged in every risk database. The durable alternative is **holding your own foreign number**. Three things decide whether it works: **exit IP quality, long-term holding cost, and SMS pricing**. Here is how the options in the simdirs catalog stack up.
 
+A cloud number works differently. The [$3 AgentPhone US number](/news/agentphone-us-number/) requires no eSIM, but verification codes are masked on accounts that have only used signup credit.
+
 ## Three buying rules
 
 1. **IP type matters more than the country code.** Risk engines score the combination of number country + IP country + IP type: an Estonian number behind a datacenter IP still gets rejected. Every card in the catalog carries an [IP exit profile](/news/esim-exit-ip-guide-2026/) — residential, datacenter or mobile.
