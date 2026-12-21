@@ -24,6 +24,14 @@ The email code at signup confirms access to your email. Later texts addressed to
 
 **The text arrived with a placeholder.** Check billing for a completed payment. Number rent deducted from promotional credit does not satisfy the payment requirement. AgentPhone recommends adding funds once. A saved card alone is not evidence of a completed payment. Use the number only for accounts you or your business control, subject to the other service's rules.
 
+## A Telegram code and a regular text on the same line
+
+On December 20, 2026, [NodeSeek user guomeiooi](https://www.nodeseek.com/post-1142940-1) described receiving texts from Google Voice but seeing a funding requirement when trying to read a Telegram code. Google Voice was the sender. The post does not demonstrate that the number could register a Google Voice account.
+
+[Reply 5 in a second discussion](https://www.nodeseek.com/post-1142490-1) also described a hidden code and a prompt to add funds. Both reports fit the documented restriction. Neither supplied a successful follow-up after payment on the same service. Paying removes one potential barrier, but the sender still controls acceptance.
+
+For an application you manage, try a harmless test message first. Match the destination and time to the inbox entry. If the dashboard records it but your application gets no event, check the webhook address and application logs. Keep real login codes out of shared debugging channels.
+
 ## What a quiet month costs
 
 The [billing documentation](https://docs.agentphone.ai/usage) lists standard US numbers at $3 each every 30 days. Even with no traffic, the $2 left in this example falls $1 short of renewal. That shortfall tells you nothing about the minimum deposit the checkout will accept.
@@ -31,6 +39,16 @@ The [billing documentation](https://docs.agentphone.ai/usage) lists standard US 
 US and Canadian SMS costs $0.02 per segment in either direction. A long message may span several segments. Receiving 50 segments in a billing period adds $1, bringing the total to $4 before any carrier surcharges, assuming no calls or other usage.
 
 Incoming calls also draw down the balance. The [price list](https://www.agentphone.ai/pricing) quotes $0.13 per minute when your software handles the call over a webhook and $0.22 for an AgentPhone-hosted agent. Both are billed by the second. Outbound calls require paid access. The [quickstart](https://docs.agentphone.ai/quickstart) also specifies registration and number activation for outbound US local texting.
+
+## Why one notification can cost two segments
+
+The billing guide gives an example of 161 ordinary GSM-7 letters. A single segment holds 160 such letters, but a multipart message normally allows 153 per part. The example takes two segments, or $0.04 at the standard US rate.
+
+Unicode messages allow 70 UTF-16 code units in one segment and 67 per part in a longer message. Some emoji consume two units. Estimate costs with the full notification text rather than counting lines on screen.
+
+If an outbound message fails after a charge, look for a separate credit in Billing. Only eligible failures qualify for automatic credits. The channel and error code matter. Keep the message ID handy for a billing inquiry.
+
+The [number management guide](https://docs.agentphone.ai/documentation/guides/phone-numbers) also documents an optional `expiresAt` setting that releases the number automatically. Before repurposing a software-provisioned test number as a permanent contact, check for a scheduled release as well as the available credit.
 
 ## Keep the number or stop the charges
 
