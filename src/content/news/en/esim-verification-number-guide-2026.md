@@ -10,6 +10,8 @@ Registering for ChatGPT, Google, banks or overseas platforms often fails with a 
 
 A cloud number works differently. The [$3 AgentPhone US number](/news/agentphone-us-number/) requires no eSIM, but verification codes are masked on accounts that have only used signup credit.
 
+For a WeChat inbox, see [eSender number options](/news/esender/). For US calls in a browser, compare [AntTone Personal](/news/anttone/).
+
 ## Three buying rules
 
 1. **IP type matters more than the country code.** Risk engines score the combination of number country + IP country + IP type: an Estonian number behind a datacenter IP still gets rejected. Every card in the catalog carries an [IP exit profile](/news/esim-exit-ip-guide-2026/) — residential, datacenter or mobile.
