@@ -40,6 +40,8 @@ Simple rule: city-only itineraries can take the cheapest; for mountain routes (A
 
 ## Practical buying notes
 
+Need a local number for texts? Check [Japan’s proposed ID rules for SMS plans](/news/japan-sim-id-check/) before buying.
+
 - Most Japan eSIMs activate on first connection in-country, so buying and installing before departure doesn't burn validity; BCeSIM's carrier validity runs 60–180 days, making it stockpile-friendly.
 - Hotspot: the KDDI unlimited line supports it explicitly; some budget packs cap or disable sharing — the purchase page says so.
 - Device bands: Japan's 5G is Sub-6, fully compatible with recent iPhone/Android flagships; US mmWave models simply won't find mmWave here, but Sub-6 works normally.
