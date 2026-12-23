@@ -4,33 +4,33 @@
     "zh": "Tesco Mobile 英国"
   },
   "tagline": {
-    "en": "Any use every 6 months keeps it; eSIM needs a physical card first",
-    "zh": "半年用一次就保号；eSIM 要先有实体卡再转"
+    "en": "£5 bundle, £10 first top-up: roaming and UK number retention",
+    "zh": "£5 套餐首次要充 £10，出国后怎么用？"
   },
   "description": {
-    "en": "Tesco Mobile is a 50/50 JV between retailer Tesco and O2, running on O2's network (99% 4G population coverage, 5G supported) across the UK, Ireland, Slovakia and Czechia. Entry eSIM route: order a plan bundled with a physical SIM (PAYG Essentials 30-day bundles: £5/500MB, £10/10GB, £15/25GB, £20/50GB, £30/100GB), then convert to eSIM — the website does not support direct eSIM selection. Keep-alive: one usage record every 6 months. Keep-alive is a hard rule, not a perk: per Tesco Mobile's official terms, no usage for six months or more means disconnection and possible loss of the number and remaining credit.",
-    "zh": "Tesco Mobile是零售巨头Tesco与O2各持股50%的合资虚商，走O2网络（4G覆盖99%人口，支持5G），在英国、爱尔兰、斯洛伐克和捷克提供服务。入门路径：订购带实体SIM的套餐（PAYG Essentials 30天套餐：£5/500MB、£10/10GB、£15/25GB、£20/50GB、£30/100GB），再转换为eSIM——官网不支持在线直接选eSIM。保号：每6个月内有一次使用记录（拨打电话、发短信、计费通信等）。 注意：6个月保号是官方硬性条款而非福利——超过6个月无使用会被断开，可能失去号码与余额（官方条款原文）。"
+    "en": "Tesco Mobile UK Essentials starts at £5 for 500MB over 30 days. New SIM activation requires a £10 top-up. Check your roaming zone before switching on data.",
+    "zh": "Tesco Mobile 英国预付卡的 £5 套餐含 500MB，有效期 30 天。新卡首次激活最低充值 £10。出国前先查漫游区域，别把英国套餐当成全球流量包。"
   },
   "details": {
-    "en": "Tesco Mobile's profile is retail-brand trust on O2 infrastructure: 99% 4G coverage claim with 5G, monthly and PAYG plans, and a keep-alive cadence of one usage record per 6 months.\n\nThe friction is eSIM onboarding: the site cannot sell eSIM directly — you order a plan bundled with a physical SIM (PAYG Essentials from £5/500MB up to £30/100GB, all 30-day bundles), then convert inside the account/app afterwards. That makes it the least eSIM-friendly of the reviewed UK options and awkward for buyers outside the UK who cannot easily receive a physical card.\n\nOnce converted, it behaves like the other budget MVNOs: priority below O2's own subscribers, monthly-or-PAYG flexibility, and a China-roaming story the source review does not emphasise — group it with the low-cost/flexible tier rather than the China-roaming specialists. Note: the 6-month keep-alive is an official disconnection rule - after six months without usage Tesco Mobile may disconnect the number and keep any remaining credit.",
-    "zh": "Tesco Mobile 的卖点是零售品牌信任度加 O2 网络设施：宣称 4G 人口覆盖 99% 并支持 5G，月付与 Paygo 并存，保号节奏也宽松——每 6 个月有一次使用记录即可。\n\n主要摩擦在 eSIM 入手：官网不能直接售卖 eSIM——必须先订购搭配实体 SIM 的套餐（PAYG Essentials 从 £5/500MB 到 £30/100GB，均为 30 天套餐），收卡激活后再在账户或 App 内转换为 eSIM。这使它成为本轮英国选项中对 eSIM 最不友好的一个：人身处英国之外、收实体卡困难的话，基本可以放弃这条路。\n\n转换完成后它与其他低价虚商无异：流量优先级低于 O2 本网用户，月付/Paygo 灵活切换，源盘点也未强调其中国漫游能力——归入「低价灵活」梯队，而非回国漫游专用梯队。\n\n适合的场景：人就在英国（或能收到英国邮寄的实体卡）、想要大品牌背书的低成本号码；云居民回国场景请直接看 giffgaff/CTExcel/CMLink。 注意：6个月保号是官方断开条款——超过6个月无使用可能被断开号码并失去余额（Tesco Mobile 官方条款）。"
+    "en": "Why does a £5 SIM plan ask for £10? Tesco Mobile requires a £10 initial top-up to activate a new [Essentials SIM](https://www.tescomobile.com/no-contract-sim). The £5 bundle buys 500MB for 30 days. The top-up funds the bundle; it is not a £10 activation fee on top of the bundle price. Check your balance and renewal settings before the next cycle.\n\n**Can I use my UK data abroad?** Check the [roaming destination list](https://www.tescomobile.com/roaming) first. Home From Home lets you use your remaining UK allowances in 48 destinations. If you have used up the bundle, standard charges apply. Crossing a border does not reset your data allowance.\n\nOutside that zone the price varies sharply. In the US, Canada, South Africa, Australia and New Zealand the published data rate is 1p per MB. Elsewhere it can reach £5 per MB. Keep data roaming off on the UK line until you have checked the country rate.\n\n**What if I bought a travel eSIM?** Tesco International sells a separate service, not a top-up for your Tesco Mobile SIM. On a dual-SIM phone select the travel line for mobile data and disable automatic data switching. Buying that package does not renew your UK bundle.\n\n**Keeping the number:** The [PAYG help page](https://www.tescomobile.com/help/usage-and-top-up/pay-as-you-go/pay-as-you-go-tariffs) warns that six months without use leads to disconnection and possible loss of your number and credit. Make an outgoing call or send a paid text well before the deadline. Do not rely on incoming verification texts alone.",
+    "zh": "**£5 套餐为什么要先充 £10？** 英国 Tesco Mobile 的 [Essentials 新卡](https://www.tescomobile.com/no-contract-sim)首次激活最低充值 £10。£5 是一档套餐的价格，含 500MB 流量，有效期 30 天。套餐费从余额中扣，并不是买 £5 套餐还要另交 £10 激活费。只短期使用的话，记得检查余额和自动续订设置。\n\n**英国流量包能带出国吗？** 先查[官方漫游目的地列表](https://www.tescomobile.com/roaming)。Home From Home 覆盖 48 个目的地，可沿用英国套餐剩余的通话、短信和流量额度。比如出发前已经用完流量，过境后不会再送一份，超出部分按标准资费计费。\n\n覆盖区外的价格差异很大。美国、加拿大、南非、澳大利亚和新西兰的数据漫游费为每 MB 1 便士，其他部分目的地最高可达每 MB 5 英镑。没查到目的地价格之前，先关掉英国卡的数据漫游。\n\n**已经买了 Tesco 旅行 eSIM 呢？** Tesco International 的旅行 eSIM 是独立服务，不是给 Tesco Mobile 英国卡叠加流量。双卡手机要把移动数据切到旅行卡，关闭自动切换数据线路。买旅行包也不会替英国卡续订套餐。\n\n**只收验证码能保号吗？** [预付卡帮助页](https://www.tescomobile.com/help/usage-and-top-up/pay-as-you-go/pay-as-you-go-tariffs)写明，连续六个月不用会被断开服务，号码和余额都可能丢失。不要只靠被动收短信保号。建议提前用英国卡主动拨一次电话或发一条计费短信，并确认有使用记录。"
   },
   "bestFor": {
-    "en": "UK-based shoppers who like the Tesco brand and can do the physical-SIM-to-eSIM conversion.",
-    "zh": "人在英国、认可Tesco品牌并能完成实体卡转eSIM的用户。"
+    "en": "UK users who need occasional data and travel within Home From Home destinations.",
+    "zh": "平时用量不大、偶尔去 Home From Home 覆盖地区旅行的英国用户。"
   },
   "regions": [
     "europe"
   ],
   "coverage": 1,
-  "plansFrom": 5,
+  "plansFrom": 6.39,
   "dataFrom": {
     "en": "500MB",
     "zh": "500MB"
   },
   "validity": {
-    "en": "6 months per activity",
-    "zh": "每次使用 6 个月"
+    "en": "30 days per bundle",
+    "zh": "每期套餐 30 天"
   },
   "network": {
     "en": "O2 (4G/5G)",
@@ -42,16 +42,14 @@
   "website": "https://www.tescomobile.com/",
   "features": {
     "en": [
-      "O2 network: 99% 4G coverage claim, 5G supported",
-      "One usage record per 6 months keeps the number",
-      "Monthly and PAYG plans",
-      "Physical-SIM-first flow, convert to eSIM afterwards"
+      "UK O2 network",
+      "30-day Essentials bundles",
+      "48 Home From Home destinations"
     ],
     "zh": [
-      "O2网络：宣称4G覆盖99%人口，支持5G",
-      "每6个月一次使用记录即可保号",
-      "月付与Paygo并存",
-      "先实体卡后转eSIM的流程"
+      "英国 O2 网络",
+      "30 天 Essentials 套餐",
+      "48 个 Home From Home 目的地"
     ]
   },
   "plans": [
@@ -75,35 +73,33 @@
     }
   ],
   "plansNote": {
-    "en": "PAYG Essentials tiers per Tesco Mobile official help page (2026-09 re-verify); eSIM requires post-purchase conversion.",
-    "zh": "PAYG Essentials 梯度按Tesco Mobile官方帮助页（2026-09复核）；eSIM需购后转换。"
+    "en": "The starting price is the £5 bundle, not the £10 initial top-up. The USD estimate uses ECB rates for 22 December 2026.",
+    "zh": "美元起价按 2026 年 12 月 22 日欧洲央行参考汇率折算 £5 套餐费，不代表首次充值金额。"
   },
   "pros": {
     "en": [
-      "Trusted retail brand on O2's network",
-      "Relaxed 6-month keep-alive cadence",
-      "99% 4G claim with 5G support"
+      "Use PAYG without renewing a bundle",
+      "Use UK allowances in eligible destinations"
     ],
     "zh": [
-      "可信零售品牌+O2网络",
-      "6个月保号节奏宽松",
-      "宣称4G覆盖99%人口并支持5G"
+      "可不续套餐，按量使用",
+      "指定目的地可沿用英国套餐"
     ]
   },
   "cons": {
     "en": [
-      "No direct eSIM checkout — physical SIM must ship first",
-      "Impractical for buyers outside the UK",
-      "MVNO priority below O2's own customers"
+      "£10 first top-up",
+      "Six months of inactivity risks losing the number",
+      "Out-of-zone data can be expensive"
     ],
     "zh": [
-      "不能直接下单eSIM——须先邮寄实体卡",
-      "对英国以外的买家不实用",
-      "虚商优先级低于O2本网用户"
+      "首充最低 £10",
+      "连续半年不用有丢号风险",
+      "部分地区漫游流量费用高"
     ]
   },
   "featured": false,
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-23",
   "ipProfile": {
     "country": {
       "en": "GB (UK exit when roaming, home-routed via O2)",
@@ -114,6 +110,16 @@
     "note": {
       "en": "O2 UK MVNO (O2 AS29180 mobile ranges). An independent 2026 eSIM guide explicitly lists Tesco Mobile among smaller UK networks whose roaming gives a UK IP for services like BBC iPlayer; no official Tesco/O2 doc on exit IP.",
       "zh": "O2 英国网 MVNO（O2 AS29180 移动段）。2026 年独立 eSIM 指南明确把 Tesco Mobile 列为漫游仍给英国 IP、可看 BBC iPlayer 的小运营商之一；官方无出口 IP 文档。"
+    }
+  },
+  "seo": {
+    "title": {
+      "en": "Tesco Mobile PAYG: £5 Bundles, £10 Top-Up and Roaming",
+      "zh": "英国 Tesco Mobile 预付卡：£5 套餐、首次充值与漫游保号"
+    },
+    "description": {
+      "en": "Compare Tesco Mobile UK PAYG bundles, Home From Home roaming and Tesco International travel eSIMs. Check the £10 first top-up and six-month inactivity rule.",
+      "zh": "英国 Tesco Mobile 的 £5 套餐为什么要先充 £10？对比 48 个目的地的套餐漫游、区外按量收费和 Tesco International 旅行 eSIM，说明连续半年不用的停号风险。"
     }
   }
 }
