@@ -12,7 +12,7 @@ tags: [接码, 指南, esim]
 
 想通过微信收短信，可看[易博通 eSender 选号指南](/zh/news/esender/)。需要用电脑处理美国来电，可比较 [AntTone 个人套餐](/zh/news/anttone/)。
 
-[DITO、VOXI 和 Club SIM 三年保号费用对比](/zh/news/dito-voxi-club-sim/)
+[中国大陆境内保号卡最全盘点](/zh/news/dito-voxi-club-sim/)
 
 ## 三条选购铁律
 

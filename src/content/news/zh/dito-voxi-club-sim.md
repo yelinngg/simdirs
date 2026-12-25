@@ -1,10 +1,31 @@
 ---
 lang: zh
-title: "DITO、VOXI 和 Club SIM 怎么选？三年保号要花多少钱"
-description: "菲律宾 DITO 首单 ₱89，英国 VOXI 首月 £5，香港 Club SIM 首单 HK$53。按读者账单算三年花费，查清余额低于 ₱1、180 天没发短信和忘记购包的后果。"
+title: "中国大陆境内保号卡最全盘点"
+description: "人在中国大陆，怎么留住香港、英国、美国、菲律宾和马来西亚号码？对比 10 张卡的充值、续期和漫游限制，附 DITO、VOXI、Club SIM 的三年预算。"
 date: 2026-12-25
 tags: [保号, 接码, DITO, VOXI, Club SIM]
 ---
+
+人在中国大陆，想留一个境外手机号，先看手里的卡激活了没有。以 CMLink UK 为例，已经开通的用户可以查回国套餐，新卡却不能在中国大陆首次激活。买之前问清这一步，比算三年能省几十块钱更有用。
+
+## 10 张卡，按区号怎么选？
+
+| 区号 | 卡名 | 下次要做的事 |
+| --- | --- | --- |
+| 菲律宾 +63 | DITO | 查普通话费余额，及时充值 |
+| 香港 +852 | Club SIM | 365 天内再买合资格组合 |
+| 香港 +852 | 3HK DIY | 按增值金额核对新到期日 |
+| 英国 +44 | VOXI | 180 天内充值、购包或计费使用 |
+| 英国 +44 | Three UK | 180 天内做一次合资格操作 |
+| 英国 +44 | Vodafone UK | 180 天内主动产生计费记录 |
+| 英国 +44 | giffgaff | 每 6 个月至少一次有效使用 |
+| 英国 +44 | CMLink UK | 按套餐到期日续订 |
+| 马来西亚 +60 | Hotlink Pantas | 查 App 能否买 RM30 延期包 |
+| 美国 +1 | Ultra Mobile PayGo | 每 30 天留足 US$3，另备漫游费 |
+
+表里列的是保留号码的条件。人在大陆能不能收到银行短信，还要看这张卡能否开通漫游、当地有无合作网络，以及银行是否接受这个号码。下文前三张有读者的首单记录，其余七张按运营商公布的条款比较。
+
+## 只看三张有首单记录的卡
 
 只想便宜收验证码，目标平台也接受菲律宾 +63 号码，先看 **DITO**。需要英国 +44 号码，选 **VOXI**。要留一个香港 +852 号码，选 **Club SIM**。如果注册页面只允许填香港号码，就算 DITO 三年只花十几块，也替不了 Club SIM。
 
@@ -48,6 +69,34 @@ tags: [保号, 接码, DITO, VOXI, Club SIM]
 
 要把香港号留给银行或支付账户用，先完成实名，再实际收一次目标机构的短信。换手机前也先看 [Club SIM 补卡说明](/zh/sims/club-sim/)和[香港号码保号指南](/zh/news/hk-sim-keep-alive-guide-2026/)。
 
-## 三张卡只留一张怎么选？
+## 同样留香港号，3HK DIY 充多少钱能延一年？
 
-如果三个区号都能用，先看自己在境外最容易完成哪一步。能稳定小额充值，DITO 最省。已经绑定英国号，VOXI 要记得主动发收费短信。想一年只处理一次，Club SIM 的购包日期最容易记。打算把号码用作唯一找回方式之前，先给账户留个备用邮箱或恢复码。更多选择见[接码卡选购指南](/zh/news/esim-verification-number-guide-2026/)。
+如果往返香港和内地，还要用流量，可以把 [3HK DIY](/zh/sims/3hk-diy/) 和 Club SIM 放在一起算。[3 香港增值表](https://www.three.com.hk/prepaid/DIY/tc/account/rewards/4gb-top-up-bonus)显示，充 HK$50、100、200，对应的有效期分别为 90、180、365 天，从增值当天起算。提前充钱时，别直接在旧到期日上加一年。
+
+这笔钱会充进账户。[官网的年包](https://web.three.com.hk/prepaid/diysim/hong-kong-local-travel-package.html)另计流量费用。只想保留号码，先打开 My3 看 SIM 有效期，再决定是否需要这份流量。
+
+## 已经有英国号，除了 VOXI 还有四种情况
+
+**[Three UK](/zh/sims/three-uk/) 适合能在线充值的老用户。** [现行预付卡帮助页](https://www.three.co.uk/support/pay-as-you-go)把充值、买流量包和加购包都列入 180 天内的有效操作。若在大陆发不出短信，可以先试官方充值渠道，确认到账。仅连家里 Wi-Fi 上网不算使用这张卡。
+
+**[Vodafone UK](/zh/sims/vodafone-uk/) 要看计费记录。** [普通预付卡说明](https://www.vodafone.co.uk/help/plans/how-do-i-reactivate-my-pay-as-you-go-number)写明，闲置 90 天会发提醒，满 180 天仍无有效使用就会断号，无法恢复。收到提醒就用这张卡发一条收费短信或打一次计费电话。双卡手机尤其要看清发件号码。
+
+**[giffgaff](/zh/sims/giffgaff/) 按六个月算。** [条款第 13.5 条](https://www.giffgaff.com/terms)列出了充值、购买套餐、向普通号码发短信等方式。只收短信不在清单里。六个月规则管的是闲置，不能据此认定运营商允许常年在大陆漫游。已经用它绑定重要账户，先检查注册邮箱里有没有服务限制通知。
+
+**[CMLink UK](/zh/sims/cmlink-uk/) 先查套餐名称。** [官方激活说明](https://www.cmlink.com/uk/zh/activatesim/)明确排除中国大陆首次激活。月包或年包到期后，连续 90 天没订新套餐会销号。旅游、回国、一次性、保号和体验套餐的期限只有 30 天。尤其别把“保号套餐”按月包处理。到期后能否继续收短信另说，[漫游说明](https://www.cmlink.com/uk/zh/faqs/?value=13)要求先在境外激活并正常使用一段时间，再到内地漫游。
+
+## 马来西亚 Hotlink Pantas 的两个 365 天
+
+[Hotlink](/zh/sims/hotlink/) 用户打开 App，先看自己的资费是否为 Pantas，再找 **365 days Active Period**。[延期包说明](https://www.hotlink.com.my/en/faq/products/prepaid-pantas/passes/)标价 RM30，从购买当天起算，系统取较晚的到期日，剩余天数不会累加。
+
+容易买错的是同样写着 365 天的流量包。[新卡说明](https://www.hotlink.com.my/en/faq/products/prepaid-pantas/general/)里，10GB 流量有效期有一年，但[单次充值 RM10 或以上](https://www.hotlink.com.my/en/faq/products/prepaid-pantas/top-up/)只给 30 天活跃期。设提醒时看账户状态，别照着剩余流量旁边的日期填。
+
+## 美国 Ultra Mobile PayGo 在大陆收短信也扣钱
+
+[Ultra Mobile PayGo](https://www.ultramobile.com/paygo/) 的[续费条款](https://www.ultramobile.com/mobile-plans-terms-conditions/)按 30 天扣 US$3。按[漫游费表](https://www.ultramobile.com/paygo/international-roaming/)中中国大陆一栏，走当地蜂窝网络收一条短信 US$0.10，发一条 US$0.50，语音每分钟 US$3.59。
+
+如果一个周期只收 10 条计费短信，基本费加收信费就是 **US$4**，未计税费。漫游和续费都要用钱包余额。若只存了刚够续费的 US$3，收到短信后余额就可能不够下一期扣款。买新卡前还要单独确认首次激活地点。
+
+## 在大陆换绑前，先试一次找回账户
+
+先留着旧卡。用新号收一次目标平台的短信，再从另一台设备试一次登录。确认备用邮箱和恢复码能用后，再解除旧号码的绑定。把下次充值或购包的提醒设在期限前，给支付失败留出时间。更多选择见[接码卡选购指南](/zh/news/esim-verification-number-guide-2026/)。

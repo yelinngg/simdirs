@@ -12,7 +12,7 @@ A cloud number works differently. The [$3 AgentPhone US number](/news/agentphone
 
 For a WeChat inbox, see [eSender number options](/news/esender/). For US calls in a browser, compare [AntTone Personal](/news/anttone/).
 
-[Compare three years of DITO, VOXI and Club SIM costs](/news/dito-voxi-club-sim/)
+[Keeping a SIM Active in Mainland China: 10 Options](/news/dito-voxi-club-sim/)
 
 ## Three buying rules
 

@@ -1,10 +1,31 @@
 ---
 lang: en
-title: "DITO vs VOXI vs Club SIM: Three Years of Number Retention"
-description: "Compare a ₱89 DITO order, a £5 VOXI first month and a HK$53 Club SIM order. See when to reload, send a paid text or buy a new pack to keep your number."
+title: "Keeping a SIM Active in Mainland China: 10 Options"
+description: "Compare 10 SIMs for use in mainland China, including UK activity rules, Hong Kong renewals, US roaming SMS fees and three reader budgets."
 date: 2026-12-25
 tags: [SMS, DITO, VOXI, Club SIM]
 ---
+
+Already have an active SIM, or buying one after arriving in mainland China? That distinction can rule out a plan immediately. CMLink UK offers plans for returning customers travelling to China but does not support first activation in mainland China.
+
+## Ten options by country code
+
+| Code | SIM | What to track |
+| --- | --- | --- |
+| PH +63 | DITO | Regular load balance |
+| HK +852 | Club SIM | Pack purchase within 365 days |
+| HK +852 | 3HK DIY | Expiry after a top-up |
+| UK +44 | VOXI | Qualifying use in 180 days |
+| UK +44 | Three UK | Eligible activity in 180 days |
+| UK +44 | Vodafone UK | Paid activity in 180 days |
+| UK +44 | giffgaff | Activity every six months |
+| UK +44 | CMLink UK | Plan expiry and renewal |
+| MY +60 | Hotlink Pantas | RM30 validity pass eligibility |
+| US +1 | Ultra Mobile PayGo | US$3 per 30 days plus roaming |
+
+An active number still needs roaming access, a local network partner and a sender that accepts the number. The three budgets below come from one reader. The other seven entries compare published carrier rules, not tests of SMS delivery in mainland China.
+
+## Comparing the three reader orders
 
 If the service sending your verification codes accepts a Philippine **+63** number, DITO costs the least in this comparison. For a UK **+44** number, consider VOXI. For Hong Kong **+852**, choose Club SIM. Start with the country selector on the account you need to keep. A cheap Philippine number cannot replace a required Hong Kong number.
 
@@ -48,6 +69,32 @@ If the HK$53 order included the first qualifying purchase, two more HK$15 purcha
 
 Complete registration and test a real message before linking the number to a bank account. Review the [Club SIM profile](/sims/club-sim/) and [Hong Kong number guide](/news/hk-sim-keep-alive-guide-2026/) before changing phones.
 
-## If all three country codes work
+## Hong Kong alternatives for cross-border trips
 
-Pick the task you can reliably complete from abroad. DITO needs access to small reloads. VOXI requires a record of qualifying activity. Club SIM suits someone who prefers an annual purchase. Keep a recovery email or backup code before relying on one number. See the [SMS verification guide](/news/esim-verification-number-guide-2026/) for alternatives.
+For [3HK DIY](/sims/3hk-diy/), the [top-up schedule](https://www.three.com.hk/prepaid/DIY/tc/account/rewards/4gb-top-up-bonus) gives 90 days for HK$50, 180 for HK$100 and 365 for HK$200. Count from the top-up date. Crediting the account is different from spending that balance on an [annual data package](https://web.three.com.hk/prepaid/diysim/hong-kong-local-travel-package.html). Check the SIM expiry in My3 before buying data you may never use.
+
+## Four more ways to keep a UK number
+
+**[Three UK](/sims/three-uk/)** lets you top up abroad. Its [prepaid guide](https://www.three.co.uk/support/pay-as-you-go) counts buying credit, a Data Pack or an Add-on towards the 180-day requirement. If an outgoing text fails, try an online top-up and check that the credit arrived. Browsing on home Wi-Fi alone does not count.
+
+**[Vodafone UK](/sims/vodafone-uk/)** sends a reminder after 90 days of inactivity on [standard PAYG](https://www.vodafone.co.uk/help/plans/how-do-i-reactivate-my-pay-as-you-go-number). Make a chargeable call or send a paid text before 180 days pass. On a dual-SIM phone, check which line actually sent it. Disconnection for inactivity costs you the number permanently.
+
+**[giffgaff](/sims/giffgaff/)** counts a credit or plan purchase or a text to a normal chargeable number under [section 13.5](https://www.giffgaff.com/terms). Receiving a text alone does not qualify. Meeting the six-month requirement does not guarantee indefinite roaming in China. Check your registered email for restrictions.
+
+**[CMLink UK](/sims/cmlink-uk/)** requires [activation and normal use abroad](https://www.cmlink.com/uk/en/faqs/?value=13) before roaming in mainland China. The [expiry rules](https://www.cmlink.com/uk/en/activatesim/) give monthly rolling and annual subscribers 90 consecutive days after expiry to buy another plan. Travel, Back to China, pay-as-you-go, retention and experience plans allow only 30 days. Missing the deadline costs you the number. Do not assume SMS will work throughout that window.
+
+## Malaysia’s Hotlink Pantas has two different expiry dates
+
+Check that your [Hotlink](/sims/hotlink/) tariff is Pantas. The app’s [365 days Active Period pass](https://www.hotlink.com.my/en/faq/products/prepaid-pantas/passes/) costs RM30. It runs from purchase, keeping the later expiry date rather than adding a year to the remaining days.
+
+The [10GB internet pass](https://www.hotlink.com.my/en/faq/products/prepaid-pantas/general/) also lasts 365 days. An [ordinary reload of RM10 or more](https://www.hotlink.com.my/en/faq/products/prepaid-pantas/top-up/) grants only 30 active days. Set your reminder from the account expiry, not the date beside your unused data.
+
+## US numbers on Ultra Mobile PayGo incur inbound SMS charges
+
+[Ultra Mobile PayGo](https://www.ultramobile.com/paygo/) costs [US$3 per 30-day cycle](https://www.ultramobile.com/mobile-plans-terms-conditions/). The [mainland China cellular roaming rates](https://www.ultramobile.com/paygo/international-roaming/) are US$0.10 per incoming SMS, US$0.50 per outgoing SMS and US$3.59 per voice minute.
+
+Ten incoming billable texts and no other usage bring one cycle to **US$4** before taxes and fees. Roaming draws on the PayGo wallet, so leaving exactly US$3 for renewal can backfire. Check where you can activate a new SIM before ordering.
+
+## Before switching numbers in mainland China
+
+Keep your old SIM while you test a real code from the service and sign in on another device. Check your recovery email and backup codes before unlinking the old number. Schedule renewal early enough to retry a failed payment. See the [SMS verification guide](/news/esim-verification-number-guide-2026/).
