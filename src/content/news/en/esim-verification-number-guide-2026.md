@@ -12,6 +12,8 @@ A cloud number works differently. The [$3 AgentPhone US number](/news/agentphone
 
 For a WeChat inbox, see [eSender number options](/news/esender/). For US calls in a browser, compare [AntTone Personal](/news/anttone/).
 
+[Compare three years of DITO, VOXI and Club SIM costs](/news/dito-voxi-club-sim/)
+
 ## Three buying rules
 
 1. **IP type matters more than the country code.** Risk engines score the combination of number country + IP country + IP type: an Estonian number behind a datacenter IP still gets rejected. Every card in the catalog carries an [IP exit profile](/news/esim-exit-ip-guide-2026/) — residential, datacenter or mobile.

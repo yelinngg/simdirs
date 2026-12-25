@@ -12,6 +12,8 @@ tags: [接码, 指南, esim]
 
 想通过微信收短信，可看[易博通 eSender 选号指南](/zh/news/esender/)。需要用电脑处理美国来电，可比较 [AntTone 个人套餐](/zh/news/anttone/)。
 
+[DITO、VOXI 和 Club SIM 三年保号费用对比](/zh/news/dito-voxi-club-sim/)
+
 ## 三条选购铁律
 
 1. **IP 性质比号码归属地更重要**。平台风控看的是「号码国家 + IP 国家 + IP 性质」的组合：用爱沙尼亚号码但出口是机房 IP，照样被拒。目录里每张卡的[出口 IP 画像](/zh/news/esim-exit-ip-guide-2026/)已标注住宅/机房/移动。
