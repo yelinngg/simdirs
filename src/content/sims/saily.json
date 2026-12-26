@@ -8,12 +8,12 @@
     "zh": "NordVPN 团队出品，按 GB 算便宜，3.99 美元起"
   },
   "description": {
-    "en": "Saily comes from the NordVPN team and it shows: no ads in the app, DNS filtering that blocks malicious domains while you roam, and per-gigabyte prices that often come in under Airalo. The catalogue covers 150+ destinations. Roughly the whole product is data. Numbers are a US-only add-on at US$0.99 a month since June 2026.",
-    "zh": "Saily 出自 NordVPN 团队，痕迹很明显：App 里没有广告，漫游时内置 DNS 过滤会拦恶意域名，每 GB 单价常常比 Airalo 低。目录覆盖 150+ 目的地。整个产品基本只有流量，号码是唯一的附加项，2026 年 6 月起只有美国号，0.99 美元/月。"
+    "en": "Saily is a travel eSIM from Nord Security. US numbers are sold separately, require ID verification and may be rejected by services that restrict VoIP.",
+    "zh": "Saily 是 Nord Security 团队推出的旅行 eSIM。流量包和美国 +1 号码分开购买，号码需实名，部分平台可能拒收 VoIP 号码。"
   },
   "details": {
-    "en": "Saily's pitch is a trusted name in privacy applied to travel data: the Nord Security team built it, and the app carries that DNA — clean onboarding, no ads, and built-in DNS-level filtering that blocks known malicious domains while you roam.\n\nPlans are classic data buckets (1 / 3 / 5 / 10 / 20 GB) with 7-day minimum validity, extendable by top-up, and a flexible renewal model where unused data can roll over on auto-renewing plans in supported destinations.\n\nCoverage spans 150+ destinations with multi-network routing in many markets, which reduces dead zones compared with single-network local plans.\n\nThe app supports installing the eSIM before travel and activating on arrival, and support is in-app chat. Saily frequently bundles promos (e.g. first-plan discounts) and the price per GB undercuts Airalo on many routes, though phone numbers are currently US-only (US$0.99/month since June 2026) and unlimited plans, along with the Saily Ultra subscription, arrived only in 2026.\n\nIf you already live in the Nord ecosystem (NordVPN, NordPass), the single-account experience is the most seamless on this list.\n\n## US phone number as a second line\n\nSince June 2026 Saily has offered a dedicated US (+1) number inside the app. Official pricing is a monthly subscription — the number page lists US$1.99/mo (launch pricing from US$0.99/mo), with call/text plans from US$0.99 — and identity verification (document + selfie) is required in the app after purchase. The number itself carries no data or minutes: it is for registrations, SMS verification codes and 2FA on US-only services.\n\nA Thailand-based user reported a successful field test (WeChat, 2026-10, single-user, unverified): charged 238.09 THB (~US$6.99) via KBank Visa for what the app presented as a one-year number fee, passed international KYC with a non-US passport and selfie, and used the number to receive PayPal verification SMS on a Thai iPhone — no US residency required, no country restriction observed. Official pages show monthly pricing only, so treat the ~US$6.99/year figure as a community report (possibly an in-app or regional promo) until Saily publishes an annual tier.",
-    "zh": "Saily 的卖点是隐私领域的可靠品牌切入旅行流量：由 Nord Security 团队打造，App 也继承了这一基因——引导流程清爽、无广告，并内置 DNS 级过滤，漫游时自动拦截已知恶意域名，公共网络场景多一层防护。\n\n套餐是经典的流量桶（1 / 3 / 5 / 10 / 20 GB），有效期最少 7 天，可续购延长；在支持自动续费的目的地上，未用完的流量可结转到下个周期。\n\n覆盖 150+ 目的地，不少市场支持多网络智能选路——设备会在可用运营商间自动挑选信号更好的一家，相比单网络本地包能减少盲区。\n\nApp 支持出发前先装好 eSIM、落地后一键激活，客服为应用内聊天。Saily 经常有首单折扣类促销，多数线路的每 GB 单价低于 Airalo；但注意电话号码目前仅支持美国（2026 年 6 月起 0.99 美元/月），不限量套餐与 Saily Ultra 订阅也是 2026 年才上线的新选项。\n\n如果你已在 Nord 生态（NordVPN、NordPass）里，同一账号的体验是这份名单里最顺滑的。\n\n## 美国号码副号线\n\n2026 年 6 月起 Saily 在 App 内提供专用美国（+1）号码。官方定价为按月订阅——号码页标价 US$1.99/月（上线价 0.99 美元/月起），通话/短信计划 0.99 美元起——购买后需在 App 内完成身份认证（证件 + 人脸自拍）。号码本身不含流量和通话分钟，用途是海外平台注册、接收短信验证码与 2FA。\n\n一位泰国用户实测成功（微信记录，2026-10，单用户、未核实）：通过 KBank Visa 支付 238.09 泰铢（约 6.99 美元），App 内显示为一年号码使用费；用非美国护照完成国际 KYC 认证后激活，在泰版 iPhone 上正常添加 eSIM 并成功接收 PayPal 验证短信——无需美国居留，未见国家限制。官方页面仅列月付价，\"约 6.99 美元/年\"按社区实测口径对待（可能是 App 内或地区性促销），以 Saily 官方公布为准。"
+    "en": "### Install before you travel\n\nSaily offers 1, 3, 5, 10 and 20 GB options. Install over Wi-Fi before departure and follow the activation instructions on arrival. Check coverage and when validity starts before choosing a local or regional package. If you cannot connect, check which line your phone uses for data before contacting in-app support. DNS filtering helps block known malicious domains.\n\n### Adding a US number\n\n[A Saily US number](https://saily.com/esim-phone-number/) starts at US$0.99 per month with monthly, quarterly or annual renewal. Data plans do not include a number. Call and text plans are separate. Verify your identity in the app before activation. For Chinese documents, prepare both a passport and national ID. Connected incoming and outgoing calls use the same minutes.\n\nIn October 2026 a user in Thailand reported paying 238.09 baht by KBank Visa for a year and receiving a PayPal code on a Thai-market iPhone. This is one report, not a standard annual rate. Saily warns that some platforms reject VoIP numbers.\n\nAnother user received two 940 numbers before a refund and a separate purchase yielded a 904. A Twilio Mobile result cannot guarantee delivery. Move important accounts before replacing a number because the old one cannot be recovered. See [Saily number changes and verification codes](/news/saily-us-phone-number/).",
+    "zh": "### 出发前先装好旅行 eSIM\n\nSaily 提供 1、3、5、10、20 GB 等流量档位。出行前可以连上家里的 Wi-Fi 安装 eSIM，到目的地后再按 App 提示启用。先看套餐覆盖哪些国家、有效期从哪一天起算，再决定买单国包还是区域包。遇到无法联网的情况，先检查手机的数据线路是否选中了 Saily，再联系应用内客服。内置 DNS 过滤能帮助拦截已知恶意域名。\n\n### 要美国号码得另买\n\n[Saily 美国号码](https://saily.com/esim-phone-number/)每月 US$0.99 起，可按月、季或年续订。旅行流量包不会附送号码，通话短信包另计。号码激活前要在 App 完成身份验证，中国签发的证件需同时准备护照和身份证。电话接通后，接听和拨出共用分钟数。\n\n一位在泰国的用户在 2026 年 10 月反馈，用 KBank Visa 支付 238.09 泰铢购买了一年号码服务，并在泰版 iPhone 收到过 PayPal 验证短信。这是单笔用户反馈，并非统一年费。Saily 说明部分平台可能拒绝 VoIP 号码。\n\n另一位用户免费换号前后都拿到 940 区号，退款重购才拿到 904。即使 Twilio 查询显示 Mobile，也不能保证收码。换号完成后旧号无法恢复，先迁移重要账户。详见 [Saily 美国号码换号和验证码记录](/zh/news/saily-us-phone-number/)。"
   },
   "bestFor": {
     "en": "People already paying for NordVPN, and anyone who wants cheap data with nothing else bolted on.",
@@ -71,18 +71,18 @@
         "zh": "不含流量与通话"
       },
       "validity": {
-        "en": "Monthly subscription (community-reported ~$6.99/yr option, unverified)",
-        "zh": "按月订阅（社区实测约6.99美元/年档，未核实）"
+        "en": "Monthly, quarterly or annual",
+        "zh": "月付、季付或年付"
       },
       "price": {
-        "en": "US$1.99/mo (call & text add-on plans from US$0.99)",
-        "zh": "1.99美元/月（通话短信附加包0.99美元起）"
+        "en": "From US$0.99/mo; calls and texts separate",
+        "zh": "US$0.99/月起，通话短信包另计"
       }
     }
   ],
   "plansNote": {
-    "en": "Saily's storefront is behind a bot challenge, so per-destination plan tables are not republished here. Data bucket sizes and validity are stable; prices vary by destination and promo. US number pricing verified on saily.com/esim-phone-number and the June 2026 launch release (2026-10-10): US$1.99/mo page price, launch pricing from US$0.99/mo, in-app KYC required.",
-    "zh": "Saily 商店有反爬验证，此处不转载逐目的地套餐表。流量档位与有效期稳定，价格随目的地与促销浮动。 美国号码价格经 saily.com/esim-phone-number 与 2026 年 6 月上线新闻稿核实（2026-10-10）：页面价 US$1.99/月、上线价 0.99 美元/月起，App 内需 KYC。"
+    "en": "Data prices vary by destination. Numbers renew automatically. Call and text plans start separately at US$0.99.",
+    "zh": "旅行流量按目的地定价。号码自动续订，通话短信包另购，US$0.99 起。"
   },
   "pros": {
     "en": [
@@ -100,20 +100,18 @@
   },
   "cons": {
     "en": [
-      "Numbers are US-only: US$0.99/month since June 2026, nothing for other destinations",
-      "Unlimited plans and the Ultra subscription only arrived in 2026; the catalogue was fixed data buckets before that",
-      "The storefront blocks scrapers, so third-party price tracking is thin",
-      "Saily does not publish annual number pricing; the ~US$6.99/year figure is one user report (Oct 2026, unverified)"
+      "Identity verification required for numbers",
+      "Some services reject VoIP",
+      "One free replacement; old number cannot be restored"
     ],
     "zh": [
-      "号码只有美国：2026 年 6 月起 0.99 美元/月，其它目的地没有",
-      "不限量套餐和 Ultra 订阅都是 2026 年才有的，此前只有固定流量桶",
-      "商店反爬，第三方价格追踪很少",
-      "官方没公布号码年付价，「约 6.99 美元/年」是单个用户的说法（2026-10，未核实）"
+      "号码需要实名验证",
+      "部分平台拒绝 VoIP 号码",
+      "免费换号仅一次，替换后旧号无法恢复"
     ]
   },
   "featured": true,
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-27",
   "ipProfile": {
     "country": {
       "en": "unknown",
