@@ -13,9 +13,16 @@ const HOST_REDIR = [
 const PATH_REDIR = [
   { prefix: "/en", code: 301 },
   { from: "/post/hong-kong-sim-card-esim-guide-2026", to: "/sims/3hk-diy/", code: 301 },
+  { from: "/post/hong-kong-sim-card-esim-guide-2026/", to: "/sims/3hk-diy/", code: 301 },
   { from: "/post/united-kingdom-sim-card-esim-guide-2026", to: "/sims/giffgaff/", code: 301 },
+  { from: "/post/united-kingdom-sim-card-esim-guide-2026/", to: "/sims/giffgaff/", code: 301 },
   { from: "/post/united-states-sim-card-esim-guide-2026", to: "/news/how-to-choose-travel-esim-2026/", code: 301 },
-  { from: "/post/eskimo-esim-review", to: "/sims/", code: 301 },
+  { from: "/post/united-states-sim-card-esim-guide-2026/", to: "/news/how-to-choose-travel-esim-2026/", code: 301 },
+  // 2026-12-28: point Eskimo review to dedicated /sims/eskimo/ and map legacy Japan guide 404 to /news/japan-esim-guide-2026/
+  { from: "/post/eskimo-esim-review", to: "/sims/eskimo/", code: 301 },
+  { from: "/post/eskimo-esim-review/", to: "/sims/eskimo/", code: 301 },
+  { from: "/post/japan-esim-guide-airalo-nomad-holafly-2026", to: "/news/japan-esim-guide-2026/", code: 301 },
+  { from: "/post/japan-esim-guide-airalo-nomad-holafly-2026/", to: "/news/japan-esim-guide-2026/", code: 301 },
   // 2026-10-30: /sims/cteuk/ merged into /sims/ctexcel-uk/. Both slugs pointed
   // at ctexcel.com/uk and split the same query across two duplicate pages.
   // Kept as permanent 301s so the old URL's signals land on the survivor.
