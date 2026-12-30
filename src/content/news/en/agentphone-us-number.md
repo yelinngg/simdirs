@@ -1,77 +1,67 @@
 ---
 lang: en
-title: "AgentPhone US numbers: $3 rent and the SMS code limit"
-description: "See what the $5 signup credit covers, why an AgentPhone text may contain a placeholder, and how to keep or release a US number billed every 30 days."
+title: "Can AgentPhone receive SMS codes? US number setup and costs"
+description: "See what the $5 credit covers, how to test a US number, why a code may be hidden and what you’ll need to renew the line after 30 days."
 date: 2026-12-21
 tags: [US numbers, VoIP, SMS, AgentPhone]
 ---
 
-One user signed up at [AgentPhone](https://www.agentphone.ai/) by email, entered the six digits sent to their inbox and found an active US +1 number in the dashboard. The first $3 rental charge left $2 of the $5 welcome credit. The user reported no deposit or card on file at that point.
+**AgentPhone can receive ordinary texts, but the signup credit alone won’t let you read one-time codes.** Even after you pay, the sender may reject the number. If you only need it for one account, check which types of numbers that service accepts before spending anything.
 
-Can that remaining credit get you a login code from another site? **AgentPhone replaces one-time codes with placeholders on accounts that have never made a real payment.** Its [verification guide](https://www.agentphone.ai/use-case/verification-codes) specifically excludes the signup credit. A positive balance and a paid account are two different things here.
+[AgentPhone](https://www.agentphone.ai/) provides cloud numbers for software and AI assistants. For example, your application could read a customer’s request to reschedule an appointment and update a calendar. You don’t install a SIM or get a US data plan. For a mobile line on your handset, see the [SIM and eSIM verification guide](/news/esim-verification-number-guide-2026/).
 
-## Why one user paid nothing and another added $10
+## How far does the $5 credit go?
 
-The author of a Xiaohongshu post about getting a US number at no upfront cost described a browser signup. They selected Sign up, entered their name and email, clicked Send code and used the six digits from the email to select Verify and create account. They then chose a US number under Numbers in the dashboard. That route did not require a mobile app.
+The [billing guide](https://docs.agentphone.ai/usage) lists a one-time $5 credit. Renting a standard US number costs $3, leaving $2 without an upfront payment. **The rental renews every 30 days. The credit doesn’t.**
 
-A different person in the comments reported a payment prompt when trying to read a verification code. They later said they had added **$10**. They did not show a minimum deposit or say whether the earlier code became visible. **That deposit is not evidence of a $10 unlock fee.**
+| Item | Rate | Billing unit |
+| --- | --- | --- |
+| Standard US number | $3 | Per number every 30 days |
+| US and Canadian texts | $0.02 | Per segment, incoming or outgoing |
+| Calls handled by your software | $0.13/min | Per second |
+| AgentPhone-hosted voice agent | $0.22/min | Per second |
 
-In Billing, look for a successful payment with a receipt, separate from promotional credit. Check the amount offered at checkout before paying. If auto-recharge is on, check both the balance that triggers a charge and the amount the service adds each time.
+Suppose you receive 50 segments and make no calls or other transactions. That’s $1 for texts and $3 for rent. You have $1 left and need another $2 for the next rental. This example excludes possible carrier surcharges. The shortfall is not a minimum deposit. See the [price list](https://www.agentphone.ai/pricing) for voice rates.
 
-## Can I use the number to verify Codex?
+A single message in your inbox can cost two segments. For instance, 161 ordinary GSM-7 letters cost $0.04. A Unicode text can hold 70 UTF-16 code units, dropping to 67 per part in a longer message. Some emoji take two units.
 
-**Don’t top up solely for Codex verification.** A commenter asked about it but did not report a successful test. [OpenAI’s phone verification guide](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like) says a prompt may appear when using Codex in the ChatGPT desktop app or signing in to Codex CLI with a ChatGPT account. You need a supported mobile number you control. VoIP, landline and Google Voice numbers are not supported.
+## How to set up a number and test the inbox
 
-Connecting Codex to an inbox through MCP tools gives it access to messages. That integration says nothing about which numbers OpenAI accepts at sign-in. A +1 prefix alone does not establish how a service classifies a line, and adding credit won’t change that classification.
+The author of a Xiaohongshu post about getting a US number with no upfront payment described the following browser signup. You don’t need a mobile app for this route.
 
-## Where the messages go
+1. Select **Sign up**, enter your name and email and click **Send code**.
+2. Enter the six digits from your email and select **Verify and create account**. This confirms access to your email, not SMS delivery to a US number.
+3. Choose a US number under **Dashboard → Numbers**. Check the rental period and price before confirming, then note your balance and next billing date.
+4. Send a harmless test text from your own phone. Check the number’s inbox first. If the message is there but your application didn’t receive a notification, check the webhook address and application logs.
 
-AgentPhone gives software and AI agents a cloud phone number for texts and calls. There is no SIM to insert or eSIM profile to install. Your phone keeps using its existing internet connection. Renting a US number does not give you mobile data for a trip to the US.
+**Can you reply right away?** The [quickstart](https://docs.agentphone.ai/quickstart) explains that outbound US local texting requires 10DLC registration and number activation. Replies count as outbound texts. Outbound calls require paid access. If a text fails after a charge, look for a separate credit in Billing using the message ID. Only eligible failures receive automatic credits.
 
-The email code at signup confirms access to your email. Later texts addressed to the US number travel separately. An application can read inbound messages or receive them at a webhook, an address that accepts new messages automatically. Before connecting a shared workspace, check who can read messages and where the application stores logs.
+## Why isn’t the verification code visible?
 
-## Three different reasons a code may be missing
+### The website rejects the number immediately
 
-**The site rejects the number immediately.** Some services decline numbers they classify as VoIP. Paying AgentPhone cannot change the sender's policy. Check which verification methods the site accepts before spending money specifically for that account.
+Check whether the sender requires a mobile line. A +1 prefix doesn’t distinguish a mobile number from a VoIP line. Paying AgentPhone won’t change the sender’s eligibility rules.
 
-**The site says it sent a text, but there is no message.** Check the country code and final digits against the number in your dashboard. Look for a matching inbound record. A text from a colleague confirms that one sender can reach you, but it tells you little about a particular site's verification service.
+One commenter asked about Codex. [OpenAI’s phone verification guide](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like) excludes VoIP, landline and Google Voice numbers when phone verification is required. Giving Codex CLI access to an inbox through MCP tools doesn’t establish that the number will work at sign-in. **Don’t top up solely for Codex verification.**
 
-**The text arrived with a placeholder.** Check billing for a completed payment. Number rent deducted from promotional credit does not satisfy the payment requirement. AgentPhone recommends adding funds once. A saved card alone is not evidence of a completed payment. Use the number only for accounts you or your business control, subject to the other service's rules.
+### The website says it sent a text, but the inbox is empty
 
-## A Telegram code and a regular text on the same line
+Check the country code, last few digits and time of the request. Send an ordinary test text. If only that message arrives, ask the sender whether it supports your number. A missing message alone isn’t evidence that your balance is too low.
 
-On December 20, 2026, [NodeSeek user guomeiooi](https://www.nodeseek.com/post-1142940-1) described receiving texts from Google Voice but seeing a funding requirement when trying to read a Telegram code. Google Voice was the sender. The post does not demonstrate that the number could register a Google Voice account.
+### The text arrived with a placeholder instead of digits
 
-[Reply 5 in a second discussion](https://www.nodeseek.com/post-1142490-1) also described a hidden code and a prompt to add funds. Both reports fit the documented restriction. Neither supplied a successful follow-up after payment on the same service. Paying removes one potential barrier, but the sender still controls acceptance.
+[AgentPhone’s verification guide](https://www.agentphone.ai/use-case/verification-codes) says it replaces one-time codes with placeholders until the account has made a real payment. Rental charges deducted from promotional credit don’t count. Check **Billing** for a successful payment rather than relying on the balance.
 
-For an application you manage, try a harmless test message first. Match the destination and time to the inbox entry. If the dashboard records it but your application gets no event, check the webhook address and application logs. Keep real login codes out of shared debugging channels.
+A different person in the Xiaohongshu comments reported a payment prompt and later said they added **$10**. They didn’t say whether the earlier code became visible or show that $10 was a minimum. Check the amount offered at checkout and whether automatic top-ups are enabled.
 
-## What a quiet month costs
+[A NodeSeek user](https://www.nodeseek.com/post-1142940-1) received an ordinary message sent from Google Voice but encountered a payment prompt for a Telegram code on the same line. [Another commenter](https://www.nodeseek.com/post-1142490-1) reported a similar prompt. Neither documented successful verification after paying.
 
-The [billing documentation](https://docs.agentphone.ai/usage) lists standard US numbers at $3 each every 30 days. Even with no traffic, the $2 left in this example falls $1 short of renewal. That shortfall tells you nothing about the minimum deposit the checkout will accept.
+## Renewing or releasing your number
 
-US and Canadian SMS costs $0.02 per segment in either direction. A long message may span several segments. Receiving 50 segments in a billing period adds $1, bringing the total to $4 before any carrier surcharges, assuming no calls or other usage.
+**To keep the line**, set a reminder using the next charge date in Numbers and allow $3 plus expected usage. A 30-day cycle can shift against the calendar. If you provisioned the number through software, check for an [automatic release date](https://docs.agentphone.ai/documentation/guides/phone-numbers) in `expiresAt` as well.
 
-Incoming calls also draw down the balance. The [price list](https://www.agentphone.ai/pricing) quotes $0.13 per minute when your software handles the call over a webhook and $0.22 for an AgentPhone-hosted agent. Both are billed by the second. Outbound calls require paid access. The [quickstart](https://docs.agentphone.ai/quickstart) also specifies 10DLC registration and number activation for outbound US local texting. Receiving an ordinary text does not require that registration, but even a brief reply counts as outbound.
+**If renewal fails**, credit-billed numbers have a 30-day grace period before release. The billing guide doesn’t promise uninterrupted SMS service during that period.
 
-## Why one notification can cost two segments
+**To stop paying**, change any account recovery methods first. Stay signed in while you test the replacement in another window. Then release the number under Numbers. Deleting the AI assistant alone won’t stop rental charges. Releasing the number is irreversible.
 
-The billing guide gives an example of 161 ordinary GSM-7 letters. A single segment holds 160 such letters, but a multipart message normally allows 153 per part. The example takes two segments, or $0.04 at the standard US rate.
-
-Unicode messages allow 70 UTF-16 code units in one segment and 67 per part in a longer message. Some emoji consume two units. Estimate costs with the full notification text rather than counting lines on screen.
-
-If an outbound message fails after a charge, look for a separate credit in Billing. Only eligible failures qualify for automatic credits. The channel and error code matter. Keep the message ID handy for a billing inquiry.
-
-The [number management guide](https://docs.agentphone.ai/documentation/guides/phone-numbers) also documents an optional `expiresAt` setting that releases the number automatically. Before repurposing a software-provisioned test number as a permanent contact, check for a scheduled release as well as the available credit.
-
-## Keep the number or stop the charges
-
-The user in the opening example saw January 19, 2027 as the next charge date. Check your own dashboard before setting a reminder. A 30-day cycle can shift against the calendar.
-
-The billing guide gives credit-billed numbers a 30-day grace period after an unpaid renewal before release. It does not promise uninterrupted messaging during that period. Keep enough credit for both rent and traffic if you depend on the number.
-
-Before giving up the number, set up another recovery method for important accounts. Save backup codes and try signing in from a second window while the original session stays open. Remove the old number from recovery settings before releasing it under Numbers in AgentPhone. **Deleting the agent alone leaves number charges running. Releasing the number is irreversible.**
-
-If you need a mobile line on your handset, see the [SIM and eSIM verification guide](/news/esim-verification-number-guide-2026/). Check that the plan includes a mobile number and inbound SMS before comparing renewal costs.
-
-Checked December 30, 2026. The signup and deposit reports come from different users. SimDirs did not independently reproduce that signup or test verification on third-party sites.
+Checked December 30, 2026. Signup and message delivery reports come from users. The cost example uses published rates. SimDirs did not independently test third-party verification.
