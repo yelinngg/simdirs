@@ -10,6 +10,20 @@ One user signed up at [AgentPhone](https://www.agentphone.ai/) by email, entered
 
 Can that remaining credit get you a login code from another site? **AgentPhone replaces one-time codes with placeholders on accounts that have never made a real payment.** Its [verification guide](https://www.agentphone.ai/use-case/verification-codes) specifically excludes the signup credit. A positive balance and a paid account are two different things here.
 
+## Why one user paid nothing and another added $10
+
+The author of a Xiaohongshu post about getting a US number at no upfront cost described a browser signup. They selected Sign up, entered their name and email, clicked Send code and used the six digits from the email to select Verify and create account. They then chose a US number under Numbers in the dashboard. That route did not require a mobile app.
+
+A different person in the comments reported a payment prompt when trying to read a verification code. They later said they had added **$10**. They did not show a minimum deposit or say whether the earlier code became visible. **That deposit is not evidence of a $10 unlock fee.**
+
+In Billing, look for a successful payment with a receipt, separate from promotional credit. Check the amount offered at checkout before paying. If auto-recharge is on, check both the balance that triggers a charge and the amount the service adds each time.
+
+## Can I use the number to verify Codex?
+
+**Don’t top up solely for Codex verification.** A commenter asked about it but did not report a successful test. [OpenAI’s phone verification guide](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like) says a prompt may appear when using Codex in the ChatGPT desktop app or signing in to Codex CLI with a ChatGPT account. You need a supported mobile number you control. VoIP, landline and Google Voice numbers are not supported.
+
+Connecting Codex to an inbox through MCP tools gives it access to messages. That integration says nothing about which numbers OpenAI accepts at sign-in. A +1 prefix alone does not establish how a service classifies a line, and adding credit won’t change that classification.
+
 ## Where the messages go
 
 AgentPhone gives software and AI agents a cloud phone number for texts and calls. There is no SIM to insert or eSIM profile to install. Your phone keeps using its existing internet connection. Renting a US number does not give you mobile data for a trip to the US.
@@ -38,7 +52,7 @@ The [billing documentation](https://docs.agentphone.ai/usage) lists standard US 
 
 US and Canadian SMS costs $0.02 per segment in either direction. A long message may span several segments. Receiving 50 segments in a billing period adds $1, bringing the total to $4 before any carrier surcharges, assuming no calls or other usage.
 
-Incoming calls also draw down the balance. The [price list](https://www.agentphone.ai/pricing) quotes $0.13 per minute when your software handles the call over a webhook and $0.22 for an AgentPhone-hosted agent. Both are billed by the second. Outbound calls require paid access. The [quickstart](https://docs.agentphone.ai/quickstart) also specifies registration and number activation for outbound US local texting.
+Incoming calls also draw down the balance. The [price list](https://www.agentphone.ai/pricing) quotes $0.13 per minute when your software handles the call over a webhook and $0.22 for an AgentPhone-hosted agent. Both are billed by the second. Outbound calls require paid access. The [quickstart](https://docs.agentphone.ai/quickstart) also specifies 10DLC registration and number activation for outbound US local texting. Receiving an ordinary text does not require that registration, but even a brief reply counts as outbound.
 
 ## Why one notification can cost two segments
 
@@ -52,7 +66,7 @@ The [number management guide](https://docs.agentphone.ai/documentation/guides/ph
 
 ## Keep the number or stop the charges
 
-The user saw January 19, 2027 as the next charge date. Check your own dashboard before setting a reminder. A 30-day cycle can shift against the calendar.
+The user in the opening example saw January 19, 2027 as the next charge date. Check your own dashboard before setting a reminder. A 30-day cycle can shift against the calendar.
 
 The billing guide gives credit-billed numbers a 30-day grace period after an unpaid renewal before release. It does not promise uninterrupted messaging during that period. Keep enough credit for both rent and traffic if you depend on the number.
 
@@ -60,4 +74,4 @@ Before giving up the number, set up another recovery method for important accoun
 
 If you need a mobile line on your handset, see the [SIM and eSIM verification guide](/news/esim-verification-number-guide-2026/). Check that the plan includes a mobile number and inbound SMS before comparing renewal costs.
 
-Checked December 21, 2026. The signup experience comes from one user. SimDirs did not independently reproduce that signup or test verification on third-party sites.
+Checked December 30, 2026. The signup and deposit reports come from different users. SimDirs did not independently reproduce that signup or test verification on third-party sites.
