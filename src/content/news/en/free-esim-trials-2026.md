@@ -1,7 +1,7 @@
 ---
 lang: en
-title: "Free eSIM Trials in 2026: Every $0 Data Offer We Could Verify"
-description: "A verified catalog of 2026's free eSIM offers: 1GB new-user trials (co:sim, Nomad), 10-year free claims (dtcpay), ad-supported data (Firsty), never-expiring 250MB (Eskimo), Visa cardholder perks (GigSky) — with the catches each one carries."
+title: "Free eSIM Trials in 2027: Every $0 Data Offer We Could Verify"
+description: "Verified 2027 free eSIM offers: 1GB trials (co:sim, Nomad), 10-year dtcpay claims, ad-supported Firsty, 250MB Eskimo, Visa GigSky — plus each catch."
 date: 2026-10-12
 tags: [esim, free, guide]
 ---

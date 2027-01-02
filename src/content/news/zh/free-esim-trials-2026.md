@@ -1,7 +1,7 @@
 ---
 lang: zh
-title: "2026 免费 eSIM 盘点：我们能核实的每一个 $0 流量offer"
-description: "实测核对的 2026 免费 eSIM 大全：1GB 新人试用（co:sim、Nomad）、10 年有效期免费领取（dtcpay）、看广告换流量（Firsty）、永不过期的 250MB（Eskimo）、Visa 持卡人 5GB（GigSky）——每个都写清附带条件。"
+title: "2027 免费 eSIM 盘点：我们能核实的每一个 $0 流量 Offer"
+description: "实测核对的 2027 免费 eSIM 大全：1GB 新人试用（co:sim、Nomad）、10 年有效期免费领取（dtcpay）、看广告换流量（Firsty）、永不过期的 250MB（Eskimo）、Visa 持卡人 5GB（GigSky）——每个都写清附带条件。"
 date: 2026-10-12
 tags: [esim, 免费, 指南]
 ---
